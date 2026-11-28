@@ -34,6 +34,7 @@ flowchart TD
 
 | 论文 | 主要位置 | 诊断 / 干预 |
 |---|---|---|
+| [FINER](../papers/finer.md) | 查询事实与答案偏好、LoRA q_proj / v_proj | 同图正负成对 MCQ 与细粒度 DPO |
 | [VisER](../papers/viser.md) | object token states、visual logits 与前缀词嵌入 | 视觉证据诊断与 post-hoc 对象检测 |
 | [LEAD](../papers/lead-entropy-aware-decoding.md) | next-token 熵与输入 embedding | 门控潜在/离散解码；静态视觉特殊词锚点 |
 | [Reallocating Attention](../papers/reallocating-attention.md) | head output，输出投影前 | 层深×视觉mass分型并增强；不直接改attention概率 |
