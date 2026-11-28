@@ -52,6 +52,7 @@ tags:
 
 ### CVPR 主会历史补齐
 
+- [FINER](../papers/finer.md) 已从历史候选晋升。正文结果、补充协议和发布代码的解码默认值分别登记。
 - [MIOH](../papers/mioh.md) 已完成正文、补充与版本核验。完整题库、代码和许可仍待核。
 - P1：[OSI-Bench](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_From_Indoor_to_Open_World_Revealing_the_Spatial_Reasoning_Gap_CVPR_2026_paper.html)。有[作者项目](https://mingrui-wu.github.io/osi-bench/)，待查盲测、合成异常场景、度量真值与领域偏移。
 - P2：[VisRes Bench](https://openaccess.thecvf.com/content/CVPR2026/html/Tortei_VisRes_Bench_On_Evaluating_the_Visual_Reasoning_Capabilities_of_VLMs_CVPR_2026_paper.html)。核对图谜及自然图像的推理设置、文本线索残留和数据许可。
@@ -115,3 +116,14 @@ PMLR 306于2026-09-29公开。本轮完成全卷标题筛选，并对19篇直接
 | P1 | [Say Less, Hallucinate Less?](https://arxiv.org/abs/2611.23179) | 对照早 EOS、生成长度和对象覆盖；预印本评估代码尚待公开 |
 | P2 | [FlashAttention with Statistics](https://arxiv.org/abs/2610.21483) | 相邻 LLM 系统工作；核对 VLM 多模态注意统计、短上下文开销与 kernel 适配 |
 | P1 | [Contrast Where It Matters](https://arxiv.org/abs/2611.25524v1) | 预印本。审计动态视觉证据选区、全局对照、分布偏移和 Recall，与已有对比解码工作逐项区分 |
+
+## 2026-11-28 增量预印本
+
+| 优先级 | 官方预印本 | 精读前核验 |
+|---|---|---|
+| P1 | [CONCOR v2](https://arxiv.org/abs/2611.30460v2) | 核对正确和错误候选能否共享前缀，分开原始视觉依赖、对比分数和筛选效应 |
+| P1 | [CLOSE](https://arxiv.org/abs/2611.28589) | 检查自询阈值、在线记忆和伪标签的评测隔离，比较相同拒绝率下 Recall |
+| P1 | [RelPRM](https://arxiv.org/abs/2611.33903) | 比较关系反转、无关编辑和释义一致性，核对步骤标注及复算资源 |
+| P2 | [SEAM](https://arxiv.org/abs/2611.34598) | 自适应选题下的匹配预算、冻结技能库、独立真值审计与选择偏差 |
+| P2 | [STAR](https://arxiv.org/abs/2611.32472) | 核对局部反事实和双世界前缀如何对齐，以及裁剪、遮挡与训练成本 |
+| P2 | [LLMs Memorize Their Own Hallucinations](https://arxiv.org/abs/2611.26863) | 文本后训练经验证据。核对被强化与未强化错误的匹配，VLM 迁移尚无直接证据 |
