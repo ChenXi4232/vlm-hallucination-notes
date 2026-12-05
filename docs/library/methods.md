@@ -6,7 +6,7 @@ tags:
 
 # 方法论文
 
-本页是已通过 Deep Paper Note 校验的论文目录；方法细节、主结果、消融与局限只在对应论文页维护。当前共 48 篇，全部带有可追溯的官方方法图或明确来源边界的等价抽象/缺图说明与实验登记。
+本页是已通过 Deep Paper Note 校验的论文目录；方法细节、主结果、消融与局限只在对应论文页维护。当前共 49 篇，全部带有可追溯的官方方法图或明确来源边界的等价抽象/缺图说明与实验登记。
 
 ## Logit / decoding
 
@@ -58,6 +58,7 @@ tags:
 
 ## Benchmark 与 Benchmark-guided training
 
+- [OSI-Bench](../papers/osi-bench.md) — 关系、静态和动态空间问答，拆分盲测、异常尺度与几何对照。
 - [FINER](../papers/finer.md) — 单项文本反事实与成对 MCQ，正负查询联合 DPO。核对训练信号、题型分布与选项解析。
 - [MIOH](../papers/mioh.md) — 多图对象分层评测，Figure 5 给同图联合与逐图汇总对照。
 - [THRONE](../papers/throne.md) — 面向自由生成、类别平衡的对象级 hallucination benchmark。

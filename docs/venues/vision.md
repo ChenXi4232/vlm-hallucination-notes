@@ -7,6 +7,7 @@ tags:
 
 # CVPR / ICCV / ECCV
 
+- [OSI-Bench](../papers/osi-bench.md) — CVPR 2026 主会，用度量真值和分步几何提示分解空间任务误差。
 - [FINER](../papers/finer.md) — CVPR 2026 主会，以同图单项文本替换测试细粒度幻觉，并用正负查询 DPO。
 - [MIOH](../papers/mioh.md) — CVPR 2026 主会，组织多图对象、计数、属性和关系评测，核对同图逐张作答与联合输入。
 - [LEAD](../papers/lead-entropy-aware-decoding.md) — CVPR 2026 主会，用 token 熵门控潜在嵌入解码；重点核对等生成预算和代码中的锚点实现。
@@ -29,6 +30,7 @@ tags:
 
 | 问题 → 阅读顺序 | 方法族 | 已有证据 | 必查局限 | 可复现基线 / 关系依据 |
 |---|---|---|---|---|
+| 空间失分来自定位、自运动还是计算 → [OSI-Bench](../papers/osi-bench.md) → [MIOH](../papers/mioh.md) | 度量 oracle / 多图条件 | OSI-Bench Tables 3–4，两种输入消融 | 公式和额外真值改变任务，近零计分随版本 | 同属空间误差诊断，数据与任务不同。本矩阵采用同题 oracle 对照 |
 | 固定图像后能否拒绝单个错项 → [FINER](../papers/finer.md) → [ROHE](../papers/removed-object-hallucination-odpo.md) | 文本最小对 / 视觉删除 | FINER Table 1 成对准确率、Table 4 正负训练消融 | 文本可预测性、选项解析、训练分布 | 两者共享存在性问题，反事实轴不同。FINER §4.2 直接对照 OPA-DPO |
 | 同样的对象信息能否跨图正确归属 → [MIOH](../papers/mioh.md) → [THRONE](../papers/throne.md) | 跨图选择题 / 开放描述 | MIOH Table 2 分层，Figure 5 同图逐张对照 | 逐图改变调用数和提示，MCQ 不能替代自由生成覆盖 | MIOH §2 引用 THRONE，作为不同评测单位比较。可先复用逐图 OR |
 | 高熵阶段如何改变下一步输入 → [LEAD](../papers/lead-entropy-aware-decoding.md) | token 熵门控与 embedding 混合 | Table 1 锚点强度、Table 2 任务结果 | 图像特殊词是静态词向量；公开实现与论文锚点、门限及停止条件存在差异 | 与 Reallocating 共享长推理幻觉问题，干预位置不同 |
@@ -41,4 +43,4 @@ tags:
 | 正交子空间能否避免误伤 → [Beyond Global Editing](../papers/beyond-global-editing.md) → [HulluEdit](../papers/hulluedit.md) | 逐样本低秩投影 / 在线逐token收缩 | HulluEdit Table 4组件消融、Supplement Table 9 Recall | 代数保护不等于语义保护；论文—代码gate差异 | 本站按低秩编辑问题组织；不宣称机制等价 |
 | 偏好优化数据从哪里来 → [OPA-DPO](../papers/opa-dpo.md) | Training / Alignment | Note登记on-policy偏好数据和比较 | 数据来源、模型policy匹配和recall | 与无需参数训练方法不直接比成本 |
 
-PTI与FLB共享“早期证据如何影响后续输出”的问题，但本轮未发现直接互引，也没有证据证明二者机制等价。AdaIAT与HulluEdit分别增加prefix注意和在线子空间两条路线；阅读时先查主表、失败条件与代码边界。最新论文集、来源与 CVPR 2027 指南核对见 [2026-11-28 核验](../reading-notes/research-atlas-20261128.md)。
+PTI与FLB共享“早期证据如何影响后续输出”的问题，但本轮未发现直接互引，也没有证据证明二者机制等价。AdaIAT与HulluEdit分别增加prefix注意和在线子空间两条路线；阅读时先查主表、失败条件与代码边界。最新论文集、来源与 CVPR 2027 指南核对见 [2026-12-05 核验](../reading-notes/research-atlas-20261205.md)。
