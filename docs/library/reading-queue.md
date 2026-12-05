@@ -54,7 +54,7 @@ tags:
 
 - [FINER](../papers/finer.md) 已从历史候选晋升。正文结果、补充协议和发布代码的解码默认值分别登记。
 - [MIOH](../papers/mioh.md) 已完成正文、补充与版本核验。完整题库、代码和许可仍待核。
-- P1：[OSI-Bench](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_From_Indoor_to_Open_World_Revealing_the_Spatial_Reasoning_Gap_CVPR_2026_paper.html)。有[作者项目](https://mingrui-wu.github.io/osi-bench/)，待查盲测、合成异常场景、度量真值与领域偏移。
+- [OSI-Bench](../papers/osi-bench.md) 已晋升，分别核对盲测、异常尺寸和几何信息实验。
 - P2：[VisRes Bench](https://openaccess.thecvf.com/content/CVPR2026/html/Tortei_VisRes_Bench_On_Evaluating_the_Visual_Reasoning_Capabilities_of_VLMs_CVPR_2026_paper.html)。核对图谜及自然图像的推理设置、文本线索残留和数据许可。
 
 ## NeurIPS 2026官方论文页候选（未精读）
@@ -127,3 +127,15 @@ PMLR 306于2026-09-29公开。本轮完成全卷标题筛选，并对19篇直接
 | P2 | [SEAM](https://arxiv.org/abs/2611.34598) | 自适应选题下的匹配预算、冻结技能库、独立真值审计与选择偏差 |
 | P2 | [STAR](https://arxiv.org/abs/2611.32472) | 核对局部反事实和双世界前缀如何对齐，以及裁剪、遮挡与训练成本 |
 | P2 | [LLMs Memorize Their Own Hallucinations](https://arxiv.org/abs/2611.26863) | 文本后训练经验证据。核对被强化与未强化错误的匹配，VLM 迁移尚无直接证据 |
+
+## 2026-12-05 增量预印本
+
+| 优先级 | 预印本 | 精读前核验 |
+|---|---|---|
+| P1 | [When Text Lies, Patches Don't](https://arxiv.org/abs/2612.04517v1) | 核对视觉 token 的 Jacobian lens、梯度目标、冻结前缀和额外反向成本。 |
+| P1 | [Beyond the Current Prediction](https://arxiv.org/abs/2612.04714v1) | 解码轨迹可补对象首次出现的单点信号，核对前驱特征可用时机与长度泄漏。 |
+| P1 | [Seeing Objects Is Not Enough](https://arxiv.org/abs/2612.05017v1) | 显式区分对象识别和关系判断，需核对对象匹配控制、错误关系与等预算干预。 |
+| P1 | [Can LLMs Recover Visual Evidence Lost to Token Compression?](https://arxiv.org/abs/2611.40030v1) | 固定压缩后输入的不可区分性可约束恢复主张。需核对精确碰撞与近似碰撞假设。 |
+| P1 | [When Instruction-Visual Binding Weakens](https://arxiv.org/abs/2611.39304v1) | 核对指令—视觉绑定分数的条件依赖、替代解释、梯度与额外调用成本。 |
+| P2 | [HalluWord](https://arxiv.org/abs/2611.40884v1) | 跨骨干词级定位。核对标注、词片映射及共享图问题是否跨 split。 |
+| P2 | [Same Answer, Different Evidence](https://arxiv.org/abs/2611.40308v2) | 同答案的视觉证据对照有意义，需核查干预区域的独立验证和测试时训练预算。 |

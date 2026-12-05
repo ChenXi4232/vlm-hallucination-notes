@@ -20,6 +20,7 @@ tags:
 | Visual CounterFact | 颜色/大小的 pixel–prior 反事实冲突与 steering | GPT-4o 筛选、SAM2 编辑伪影、仅两类属性 |
 | CountBench-PIH | 对 baseline 计数正确样本施加 $N+k$ prompt 冲突 | 491 图规模小、任务定义依赖提示语义 |
 | ROHE | MSCOCO 2017 对象移除后的成对存在性评测 | LaMa 伪影、人工筛选偏差、仅 object existence |
+| OSI-Bench | [有尺度的多传感器室外视频问答](../papers/osi-bench.md) | 标定、共享场景、对象编号与近零真值 |
 | CompreCap / DOCCI / Pixmo-caption | [FINER](../papers/finer.md) 用前两者构造评测，用 Pixmo 构造偏好数据 | 评测与训练分别版本化，DOCCI 文本与源图像需配对，核对重合和上游许可 |
 | COCO-ReM / PACO / SVG | [MIOH](../papers/mioh.md) 的存在/计数、属性、空间关系标注源 | 关注重复图、遗漏关系和源数据差异。完整派生题库与许可待查 |
 | SVO-Probes / MIT States / Facial Expressions | NOTICE 的 Semantic Image Pair 机制评测 | 自然配对背景差异与二选一任务简化 |

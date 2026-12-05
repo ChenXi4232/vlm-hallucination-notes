@@ -40,6 +40,7 @@ flowchart TD
 
 ## 推荐阅读顺序
 
+- [OSI-Bench](papers/osi-bench.md) 补充位置、尺度与自运动的诊断。先评估感知与对象匹配，再用真实几何量与公式区分计算错。
 - [FINER](papers/finer.md) 固定图像、替换一个文本事实。[ROHE](papers/removed-object-hallucination-odpo.md) 固定问题、删除一个视觉对象。按两条轴阅读可区分文本错项、视觉可见性和选择题作答偏置。
 - 对象存在与来源绑定可按 [ROHE](papers/removed-object-hallucination-odpo.md) 的单图删对象 → [MIOH](papers/mioh.md) 的联合/逐图存在对照 → [THRONE](papers/throne.md) 的开放描述评测阅读。三个协议分别检查反事实一致性、跨图整合和自由生成对象覆盖。
 
