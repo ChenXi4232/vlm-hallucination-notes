@@ -94,6 +94,7 @@ nav:
       - Long-form / Semantic Drift:
           - Curing Semantic Drift: papers/curing-semantic-drift.md
       - Evaluation / Benchmark & Training:
+          - HalLoc: papers/halloc.md
           - OSI-Bench: papers/osi-bench.md
           - FINER: papers/finer.md
           - MIOH: papers/mioh.md
@@ -147,6 +148,7 @@ nav:
       - 2026-11-19 来源核验: reading-notes/research-atlas-20261119.md
       - 2026-11-21 来源核验: reading-notes/research-atlas-20261121.md
       - 2026-11-28 来源核验: reading-notes/research-atlas-20261128.md
+      - 2026-12-12 来源核验: reading-notes/research-atlas-20261212.md
       - 2026-12-05 来源核验: reading-notes/research-atlas-20261205.md
       - 内容工作流: about/workflow.md
       - 公开 / 私有边界: about/publishing-boundary.md

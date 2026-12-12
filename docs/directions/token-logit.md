@@ -20,6 +20,7 @@ $$
 
 ## 关键阅读
 
+- [HalLoc](../papers/halloc.md)：将分类型监督检测器作为原始 log-prob 的对照。固定回答和前缀做图像干预，检查检测分数的视觉条件贡献。
 - [VisER](../papers/viser.md)：对象状态与视觉 token readout、生成前缀嵌入分别打分；适合事后检测对照，需另固定前缀验证视觉依赖。
 - [LEAD](../papers/lead-entropy-aware-decoding.md)：逐步熵决定潜在或离散解码；比较静态图像锚点、等预算及停止规则单因素。
 

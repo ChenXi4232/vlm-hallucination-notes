@@ -52,6 +52,7 @@ tags:
 
 ### CVPR 主会历史补齐
 
+- [HalLoc](../papers/halloc.md) 已完成 CVPR 2025 主会历史补齐。扩展自然输出的校准和对照准备见 Note。
 - [FINER](../papers/finer.md) 已从历史候选晋升。正文结果、补充协议和发布代码的解码默认值分别登记。
 - [MIOH](../papers/mioh.md) 已完成正文、补充与版本核验。完整题库、代码和许可仍待核。
 - [OSI-Bench](../papers/osi-bench.md) 已晋升，分别核对盲测、异常尺寸和几何信息实验。
@@ -139,3 +140,7 @@ PMLR 306于2026-09-29公开。本轮完成全卷标题筛选，并对19篇直接
 | P1 | [When Instruction-Visual Binding Weakens](https://arxiv.org/abs/2611.39304v1) | 核对指令—视觉绑定分数的条件依赖、替代解释、梯度与额外调用成本。 |
 | P2 | [HalluWord](https://arxiv.org/abs/2611.40884v1) | 跨骨干词级定位。核对标注、词片映射及共享图问题是否跨 split。 |
 | P2 | [Same Answer, Different Evidence](https://arxiv.org/abs/2611.40308v2) | 同答案的视觉证据对照有意义，需核查干预区域的独立验证和测试时训练预算。 |
+
+## 2026-12-12 待读批次
+
+[ACCV 2026 正式卷与 arXiv 候选](../reading-notes/research-atlas-20261212.md) 登记主会、Workshop 和增量预印本各自的评分与证据缺口。优先核对压缩前后的对象事实变化、辅助门控行为，以及视觉反事实下的先验竞争与冷启动对照。
