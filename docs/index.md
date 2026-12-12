@@ -20,10 +20,10 @@ hide:
 </div>
 
 <div class="stat-grid">
-  <div class="stat-card"><strong>49</strong><span>Deep Paper Notes</span></div>
+  <div class="stat-card"><strong>50</strong><span>Deep Paper Notes</span></div>
   <div class="stat-card"><strong>5</strong><span>核心研究方向</span></div>
   <div class="stat-card"><strong>4</strong><span>干预层级</span></div>
-  <div class="stat-card"><strong>49 / 49</strong><span>官方图/缺图说明 + 实验登记</span></div>
+  <div class="stat-card"><strong>50 / 50</strong><span>官方图/缺图说明 + 实验登记</span></div>
 </div>
 
 ## 研究入口
@@ -68,6 +68,8 @@ flowchart LR
 
 ## 最近接入
 
+- [HalLoc](papers/halloc.md)：CVPR 2025 主会，定位对象、属性、关系和场景错误，比较词级检测与生成置信度。
+- [2026-12-12 来源核验](reading-notes/research-atlas-20261212.md)：ACCV 正式卷、CVPR 投稿指南和近期视觉反事实候选。
 - [OSI-Bench](papers/osi-bench.md)：CVPR 2026 主会，分步补充对象定位和相机运动真值，检查空间误差来源。
 - [2026-12-05 来源核验](reading-notes/research-atlas-20261205.md)：正式出版状态与近期关系、绑定、词级检测候选。
 - [FINER](papers/finer.md)：CVPR 2026 主会，同图替换一个对象、属性或关系，审计真项保留与错项拒绝。

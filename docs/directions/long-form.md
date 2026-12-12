@@ -17,6 +17,8 @@ tags:
 - [M3ID](../papers/m3id.md)：conditioning dilution 与视觉 prompt amplification。
 - [Hallucination Begins Where Saliency Drops](../papers/hallucination-begins-where-saliency-drops.md)：output-token saliency drop 与局部上下文记忆强化。
 
+[HalLoc](../papers/halloc.md) 将长描述分成可标注词范围，并展示稀疏错误漏检和边界截断。复用前缀时应区分整段双向评分与在线可见信息。
+
 ## 建议分析轴
 
 - 按 token position 对齐 visual-dependence curve。

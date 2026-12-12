@@ -8,10 +8,10 @@ description: 由 Deep Paper Note front matter 自动生成
 此页由 `scripts/build_indexes.py` 根据 Deep Paper Note front matter 自动生成。分类是多维元数据，不要求一篇论文只能属于一个文件夹。
 
 <div class="stat-grid">
-<div class="stat-card"><strong>49</strong><span>Deep Paper Notes</span></div>
+<div class="stat-card"><strong>50</strong><span>Deep Paper Notes</span></div>
 <div class="stat-card"><strong>6</strong><span>研究方向</span></div>
 <div class="stat-card"><strong>10</strong><span>来源类型</span></div>
-<div class="stat-card"><strong>49</strong><span>已精读</span></div>
+<div class="stat-card"><strong>50</strong><span>已精读</span></div>
 </div>
 
 <div class="paper-index-toolbar" data-paper-index-toolbar>
@@ -22,13 +22,14 @@ description: 由 Deep Paper Note front matter 自动生成
     <option value="year-desc">论文年份：新到旧</option>
     <option value="title-asc">标题：A–Z</option>
   </select>
-  <span class="paper-sort-status" aria-live="polite">共 49 篇</span>
+  <span class="paper-sort-status" aria-live="polite">共 50 篇</span>
 </div>
 
 <div id="paper-index-table" markdown="1">
 
 | 论文 | 收录时间 | 年份 / 来源 | 研究方向 | 资源类型 | 状态 |
 |---|---:|---:|---|---|---|
+| [HalLoc: Token-level Localization of Hallucinations for Vision Language Models](halloc.md) | 2026-12-12 | 2025 · CVPR | Evaluation / Benchmark | Benchmark 论文 | 已精读 |
 | [From Indoor to Open World: Revealing the Spatial Reasoning Gap in MLLMs](osi-bench.md) | 2026-12-05 | 2026 · CVPR | Evaluation / Benchmark | Benchmark 论文 | 已精读 |
 | [FINER: MLLMs Hallucinate under Fine-grained Negative Queries](finer.md) | 2026-11-28 | 2026 · CVPR | Evaluation / Benchmark | Benchmark 与方法论文 | 已精读 |
 | [Fine-Grained Multi-Image Object Hallucination Benchmark](mioh.md) | 2026-11-21 | 2026 · CVPR | Evaluation / Benchmark | Benchmark 论文 | 已精读 |
@@ -105,6 +106,7 @@ description: 由 Deep Paper Note front matter 自动生成
 
 ### Evaluation / Benchmark
 
+- [HalLoc: Token-level Localization of Hallucinations for Vision Language Models](halloc.md)
 - [From Indoor to Open World: Revealing the Spatial Reasoning Gap in MLLMs](osi-bench.md)
 - [FINER: MLLMs Hallucinate under Fine-grained Negative Queries](finer.md)
 - [Fine-Grained Multi-Image Object Hallucination Benchmark](mioh.md)
@@ -156,7 +158,7 @@ description: 由 Deep Paper Note front matter 自动生成
 
 - **方法论文**：32
 - **机制与方法论文**：6
-- **Benchmark 论文**：3
+- **Benchmark 论文**：4
 - **Benchmark 与方法论文**：2
 - **检测论文**：2
 - **机制论文**：2
@@ -165,7 +167,7 @@ description: 由 Deep Paper Note front matter 自动生成
 
 ### 论文来源
 
-- **CVPR**：19
+- **CVPR**：20
 - **arXiv**：12
 - **ACL**：5
 - **NeurIPS**：3

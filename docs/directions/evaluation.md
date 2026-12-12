@@ -31,6 +31,7 @@ tags:
 
 ## 关键阅读
 
+- [HalLoc](../papers/halloc.md)：分开报告类型、词范围和正类校准。Caption 的标注密度远低于 VQA，须按长度与类别基率分层。
 - [OSI-Bench](../papers/osi-bench.md)：用盲测、异常尺度视频与几何真值对照拆分空间错误。
 - [FINER](../papers/finer.md)：正负问答联合计分，另报两臂正确率、选项偏置和文本-only。
 - [MIOH](../papers/mioh.md)：同图逐张作答再汇总的行为对照。单列对象错认、关系错判、计数错误与图号错绑，并核算联合与逐图 token 和调用预算。
