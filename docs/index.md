@@ -20,10 +20,10 @@ hide:
 </div>
 
 <div class="stat-grid">
-  <div class="stat-card"><strong>50</strong><span>Deep Paper Notes</span></div>
+  <div class="stat-card"><strong>51</strong><span>Deep Paper Notes</span></div>
   <div class="stat-card"><strong>5</strong><span>核心研究方向</span></div>
   <div class="stat-card"><strong>4</strong><span>干预层级</span></div>
-  <div class="stat-card"><strong>50 / 50</strong><span>官方图/缺图说明 + 实验登记</span></div>
+  <div class="stat-card"><strong>51 / 51</strong><span>官方图/缺图说明 + 实验登记</span></div>
 </div>
 
 ## 研究入口
@@ -68,6 +68,9 @@ flowchart LR
 
 ## 最近接入
 
+- [HallusionBench](papers/hallusionbench.md)：CVPR 2024 主会，对照原图、编辑图与无图，区分逐题和同题组可靠性。
+- [PatchGate v2](papers/patchgate.md)：常规 prefill 构造清单，单列新引入的错误对象与 POPE 负类误报。
+- [2026-12-19 来源核验](reading-notes/research-atlas-20261219.md)：JMLR 新论文页、PatchGate 版本变更与近期预印本候选。
 - [HalLoc](papers/halloc.md)：CVPR 2025 主会，定位对象、属性、关系和场景错误，比较词级检测与生成置信度。
 - [2026-12-12 来源核验](reading-notes/research-atlas-20261212.md)：ACCV 正式卷、CVPR 投稿指南和近期视觉反事实候选。
 - [OSI-Bench](papers/osi-bench.md)：CVPR 2026 主会，分步补充对象定位和相机运动真值，检查空间误差来源。
@@ -89,7 +92,7 @@ flowchart LR
 - [PTI](papers/prefill-time-intervention.md)：prefill-only KV编辑；显著CHAIR改善伴随F1和长度代价。
 
 - [HEAL](papers/heal-synergy-heads.md)：用四种视觉/文本反事实状态分解非冗余 heads 的模态贡献，再动态校准 synergy heads；效果明确但完整推理墙钟成本约为 baseline 的 6.22×。
-- [PatchGate](papers/patchgate.md)：从 prompt-free patch states 建立内部对象清单，以 ESI/EDE 双向 logits 编辑同时优化对象覆盖与幻觉抑制。
+- [PatchGate](papers/patchgate.md)：复用 prefill 的图像位置读取对象清单，编辑对象 logits 并门控弱图像贡献候选。
 - [Dual-Pathway Circuits](papers/dual-pathway-circuits.md)：以跨五模型 activation patching 划分 grounding 与 hallucination 双路径，并用 held-out 缩放验证。
 - [Prompt-Induced Hallucination](papers/prompt-induced-hallucination.md)：定位图文计数/颜色冲突中传播错误 prompt 的早层 heads。
 - [VES-RFT](papers/ves-rft.md)：把有图/无图熵差与可验证正确性组合成 GRPO 训练奖励。

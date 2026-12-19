@@ -196,7 +196,7 @@ Table 3 从 3,000 张 COCO 图提取对象 mention，7B 在该比较中保留 2,
 - [PAS](pas-prelim-attention-score.md) 是原文直接对照，用 attention 分配刻画前缀支持；VisER 的文本支路用原始 token embeddings 的 Top-K 余弦，支持来源代理不同。附录 A 用通用层集 $\mathcal L$ 表示 PAS，对照实现未给出实际所选层；独立复验应明确采用 PAS 原文的第 0 层并核对结果。
 - [VISOR](visor.md) 在 real/null 图像条件比较属性判断的 logit margin；VisER 在自由 caption 已出现名词处打对象存在性分数。并列测量可检验离线支持比是否对视觉输入差分提供增量。
 - [Same Attention, Different Truths](same-attention-different-truths.md) 检查视觉位置读出的对象语义一致性；VisER 将词表读出聚合进对象分数。两者都需要检验视觉词可解码性是否对应目标区域，并与场景背景的激活对照。
-- [PatchGate](patchgate.md) 从后层视觉 token 读 prompt-free 对象清单并编辑 logits；VisER 评分依赖已生成对象的 hidden state，适合固定文本上的评分比较。
+- [PatchGate](patchgate.md) 在 v2 从常规 prefill 的图像位置读出对象清单，再编辑 logits 并门控候选；VisER 评分依赖已生成对象的 hidden state，适合固定文本上的评分比较。
 
 ### 7.4 面向投稿的证据设计
 

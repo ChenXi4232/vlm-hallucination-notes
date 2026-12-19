@@ -18,6 +18,7 @@ tags:
 | ROHE | 原图/对象移除图成对 Yes/No QA | 相关场景中的 object absence | positive/negative 分项、LaMa 伪影、paired $acc^+$ |
 | CountBench-PIH | 正确计数图 + $N+k$ 冲突 prompt | prompt-induced counting hallucination | baseline 计数、offset、无数字回答率 |
 | AMBER | 生成 + 判别 | object/attribute/relation | 分类别结果与 coverage |
+| [HallusionBench](../papers/hallusionbench.md) | 视觉依赖/补充二元问答 | 原图、编辑图、适用的无图对照 | 单题/逐图/同题组聚合，拒答规则与 Yes 偏差 |
 | [HalLoc](../papers/halloc.md) | 单图 VQA、指令与描述 | 对象、属性、关系、场景词级定位 | 词/子词对齐、类别基率、合成与自然输出差异 |
 | [OSI-Bench](../papers/osi-bench.md) | 室外视频，选择与数值 | 关系、静态度量、运动 | 定义近零、题目加权、视觉预算与无效回答 |
 | [FINER](../papers/finer.md) | 单图、正负五选一成对 | 对象、属性、关系与错误前提 | 两臂、配对区间、选项结构和 text-only |

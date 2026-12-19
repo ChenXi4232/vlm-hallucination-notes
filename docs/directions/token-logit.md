@@ -24,7 +24,8 @@ $$
 - [VisER](../papers/viser.md)：对象状态与视觉 token readout、生成前缀嵌入分别打分；适合事后检测对照，需另固定前缀验证视觉依赖。
 - [LEAD](../papers/lead-entropy-aware-decoding.md)：逐步熵决定潜在或离散解码；比较静态图像锚点、等预算及停止规则单因素。
 
-- [PatchGate](../papers/patchgate.md)：从 late-layer patch states 读取 prompt-free 对象清单，以包含—排除双向 logits 编辑同时约束遗漏与幻觉。
+- [HallusionBench](../papers/hallusionbench.md)：以固定问题的原图、编辑图、无图对照测行为，再在共同前缀比较词级 logit。
+- [PatchGate](../papers/patchgate.md)：v2 从常规 prefill 的图像位置读出对象清单，联合双向 logits 编辑和图像贡献门控。
 - [Risk-aware Selective Prompting](../papers/risk-aware-selective-prompting.md)：用层级隐藏状态估计输入风险，只对高风险样本追加视觉描述提示。
 - [Same Attention, Different Truths](../papers/same-attention-different-truths.md)：对高注意视觉区域做 Logit-Lens 一致性检查，并按 mask 反事实分型。
 - [VISOR](../papers/visor.md)：用 real/null-image logit margin 分解属性判断，区分方向、margin 与 SNR。
