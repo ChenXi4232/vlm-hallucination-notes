@@ -36,12 +36,13 @@ flowchart TD
 |---|---|---|
 | [OSI-Bench](../papers/osi-bench.md) | 输入与评测层 | 盲测、尺度反事实、几何信息消融 |
 | [FINER](../papers/finer.md) | 查询事实与答案偏好、LoRA q_proj / v_proj | 同图正负成对 MCQ 与细粒度 DPO |
+| [HallusionBench](../papers/hallusionbench.md) | 输入与评测层 | 原图、编辑图、无图题组及二元行为分型 |
 | [HalLoc](../papers/halloc.md) | 评测层、独立检测器的 token 表示 | 合成词级分型、监督检测和分类型校准 |
 | [VisER](../papers/viser.md) | object token states、visual logits 与前缀词嵌入 | 视觉证据诊断与 post-hoc 对象检测 |
 | [LEAD](../papers/lead-entropy-aware-decoding.md) | next-token 熵与输入 embedding | 门控潜在/离散解码；静态视觉特殊词锚点 |
 | [Reallocating Attention](../papers/reallocating-attention.md) | head output，输出投影前 | 层深×视觉mass分型并增强；不直接改attention概率 |
 | [HEAL](../papers/heal-synergy-heads.md) | head output + visual/text value vectors | 四状态反事实贡献分解；动态 synergy-head 模态平衡校准 |
-| [PatchGate](../papers/patchgate.md) | late-layer patch states + next-token logits | prompt-free 对象 inventory；ESI 召回遗漏、EDE 抑制弱证据提及 |
+| [PatchGate](../papers/patchgate.md) | late-layer patch states + next-token logits | prefill 清单、ESI/EDE 双向编辑与直接图像贡献门控 |
 | [SADT](../papers/same-attention-different-truths.md) | visual token attention + LM head | LLCC 语义一致性；HARM/VEED 分型缓解 |
 | [VISOR](../papers/visor.md) | real/null-image logits + layer states | signed visual margin/SNR；Calib/Abstain/Adapt |
 | [Beyond Global Editing](../papers/beyond-global-editing.md) | residual hidden states | 多低秩子空间的逐样本 soft projection |

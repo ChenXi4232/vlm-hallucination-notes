@@ -40,6 +40,7 @@ flowchart TD
 
 ## 推荐阅读顺序
 
+- [HallusionBench](papers/hallusionbench.md) 固定题目、改变视觉条件，再与 [FINER](papers/finer.md) 固定图像的文本替换一起读。记录逐题组转移、编辑图风险和无图拒答。
 - 对局部幻觉先读 [HalLoc](papers/halloc.md) 的四类 span 和长描述漏检，再用 [VisER](papers/viser.md) 与 [PAS](papers/pas-prelim-attention-score.md) 的对象词协议对齐比较。固定回复后以同图对照确认视觉依赖。
 - [OSI-Bench](papers/osi-bench.md) 补充位置、尺度与自运动的诊断。先评估感知与对象匹配，再用真实几何量与公式区分计算错。
 - [FINER](papers/finer.md) 固定图像、替换一个文本事实。[ROHE](papers/removed-object-hallucination-odpo.md) 固定问题、删除一个视觉对象。按两条轴阅读可区分文本错项、视觉可见性和选择题作答偏置。
@@ -50,7 +51,7 @@ flowchart TD
     1. [Risk-aware Selective Prompting](papers/risk-aware-selective-prompting.md)
     2. [VISOR](papers/visor.md)
     3. [Same Attention, Different Truths](papers/same-attention-different-truths.md)
-    4. [PatchGate](papers/patchgate.md)
+    4. [PatchGate](papers/patchgate.md)，用 prefill 视觉清单与解码门控对照对象覆盖及新增错误。
     5. [M3ID](papers/m3id.md)
     6. [Self-Introspective Decoding](papers/self-introspective-decoding.md)
     7. [MARINE](papers/marine-image-grounded-guidance.md)

@@ -7,6 +7,7 @@ tags:
 
 # CVPR / ICCV / ECCV
 
+- [HallusionBench](../papers/hallusionbench.md) — CVPR 2024 主会，用原图、编辑图和无图问答做分组视觉诊断。
 - [HalLoc](../papers/halloc.md) — CVPR 2025 主会，分类型词级定位与独立视觉文本检测。
 - [OSI-Bench](../papers/osi-bench.md) — CVPR 2026 主会，用度量真值和分步几何提示分解空间任务误差。
 - [FINER](../papers/finer.md) — CVPR 2026 主会，以同图单项文本替换测试细粒度幻觉，并用正负查询 DPO。
@@ -31,6 +32,7 @@ tags:
 
 | 问题 → 阅读顺序 | 方法族 | 已有证据 | 必查局限 | 可复现基线 / 关系依据 |
 |---|---|---|---|---|
+| 同题换图能否可靠改答 → [HallusionBench](../papers/hallusionbench.md) → [FINER](../papers/finer.md) | 图像反事实 / 文本最小对 | HallusionBench Table 2 的 qAcc 与 aAcc，FINER Table 1 的成对准确率 | 题组长度、无图拒答和编辑伪迹 | 同属成对事实核验，干预轴不同。可复用原图/编辑图/无图和输入不变对照 |
 | 哪些词出错、错在哪里 → [HalLoc](../papers/halloc.md) → [PAS](../papers/pas-prelim-attention-score.md) | 监督 span 检测 / attention 分数 | HalLoc Tables 4、6，分类型 F1 及生成器 log-prob 对照 | 合成构数、稀疏类别、双向上下文与自然迁移 | 相同问题为对象词定位；在同图同 span 上比较独立检测、log-prob 和 PAS |
 | 空间失分来自定位、自运动还是计算 → [OSI-Bench](../papers/osi-bench.md) → [MIOH](../papers/mioh.md) | 度量 oracle / 多图条件 | OSI-Bench Tables 3–4，两种输入消融 | 公式和额外真值改变任务，近零计分随版本 | 同属空间误差诊断，数据与任务不同。本矩阵采用同题 oracle 对照 |
 | 固定图像后能否拒绝单个错项 → [FINER](../papers/finer.md) → [ROHE](../papers/removed-object-hallucination-odpo.md) | 文本最小对 / 视觉删除 | FINER Table 1 成对准确率、Table 4 正负训练消融 | 文本可预测性、选项解析、训练分布 | 两者共享存在性问题，反事实轴不同。FINER §4.2 直接对照 OPA-DPO |
@@ -45,4 +47,4 @@ tags:
 | 正交子空间能否避免误伤 → [Beyond Global Editing](../papers/beyond-global-editing.md) → [HulluEdit](../papers/hulluedit.md) | 逐样本低秩投影 / 在线逐token收缩 | HulluEdit Table 4组件消融、Supplement Table 9 Recall | 代数保护不等于语义保护；论文—代码gate差异 | 本站按低秩编辑问题组织；不宣称机制等价 |
 | 偏好优化数据从哪里来 → [OPA-DPO](../papers/opa-dpo.md) | Training / Alignment | Note登记on-policy偏好数据和比较 | 数据来源、模型policy匹配和recall | 与无需参数训练方法不直接比成本 |
 
-PTI与FLB共享“早期证据如何影响后续输出”的问题，但本轮未发现直接互引，也没有证据证明二者机制等价。AdaIAT与HulluEdit分别增加prefix注意和在线子空间两条路线；阅读时先查主表、失败条件与代码边界。最新论文集、来源与 CVPR 2027 指南核对见 [2026-12-12 核验](../reading-notes/research-atlas-20261212.md)。
+PTI与FLB共享“早期证据如何影响后续输出”的问题，但本轮未发现直接互引，也没有证据证明二者机制等价。AdaIAT与HulluEdit分别增加prefix注意和在线子空间两条路线；阅读时先查主表、失败条件与代码边界。最新论文集、来源与 CVPR 2027 指南核对见 [2026-12-19 核验](../reading-notes/research-atlas-20261219.md)。

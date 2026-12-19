@@ -31,13 +31,14 @@ tags:
 
 ## 关键阅读
 
+- [HallusionBench](../papers/hallusionbench.md)：联合逐题、逐图和同题组正确率，单列编辑图与无图拒答。
 - [HalLoc](../papers/halloc.md)：分开报告类型、词范围和正类校准。Caption 的标注密度远低于 VQA，须按长度与类别基率分层。
 - [OSI-Bench](../papers/osi-bench.md)：用盲测、异常尺度视频与几何真值对照拆分空间错误。
 - [FINER](../papers/finer.md)：正负问答联合计分，另报两臂正确率、选项偏置和文本-only。
 - [MIOH](../papers/mioh.md)：同图逐张作答再汇总的行为对照。单列对象错认、关系错判、计数错误与图号错绑，并核算联合与逐图 token 和调用预算。
 - [VisER](../papers/viser.md)：grounded 为正类时的 AUPR 与幻觉为正时的 AUPR 对应不同任务；同时记录类别基率、对象位置和每图依赖。
 
-- [PatchGate](../papers/patchgate.md)：把 Cover 与 CHAIR 设为互补主轴，并展示 full 方法可同时改善两者、却使 sentence-level Hal 退化，提醒指标聚合粒度会改变结论。
+- [PatchGate](../papers/patchgate.md)：v2 Table 5 同时改善 Cover、CHAIR 与 Hal，仍新增 215 个错误对象。另单列 POPE 二元问答的负例误报。
 - [HEAL](../papers/heal-synergy-heads.md)：同时报告 CHAIRs/CHAIRi、Recall、Length 与系统吞吐；尤其提示显存增量很小并不等价于低推理成本，墙钟时间约为原模型 6.22×。
 - [PAS](../papers/pas-prelim-attention-score.md)：对象 token 级检测应报告 AUROC/AUPRC、阈值校准和解码迁移，且需区分“部署 reference-free”与“评测有 annotation”。
 - [ROHE 与 oDPO](../papers/removed-object-hallucination-odpo.md)：用原图/对象移除图的 paired accuracy 同时约束 yes 与 no，避免单侧回答偏差。

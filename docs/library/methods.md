@@ -6,14 +6,14 @@ tags:
 
 # 方法论文
 
-本页是已通过 Deep Paper Note 校验的论文目录；方法细节、主结果、消融与局限只在对应论文页维护。当前共 50 篇，全部带有可追溯的官方方法图或明确来源边界的等价抽象/缺图说明与实验登记。
+本页是已通过 Deep Paper Note 校验的论文目录；方法细节、主结果、消融与局限只在对应论文页维护。当前共 51 篇，全部带有可追溯的官方方法图或明确来源边界的等价抽象/缺图说明与实验登记。
 
 ## Logit / decoding
 
 - [LEAD](../papers/lead-entropy-aware-decoding.md) — 按熵切换输入嵌入和离散解码；静态图像特殊词先验、潜在态与停止条件需独立对照。
 - [VisER](../papers/viser.md) — post-hoc 对象存在性检测；融合 logit-lens 图像证据和文本前缀相似度，需按正类口径和上下文重算协议比较。
 
-- [PatchGate](../papers/patchgate.md) — 从 prompt-free patch readout 构造对象清单，以 ESI/EDE 双向 logits 编辑联合约束遗漏与幻觉。
+- [PatchGate](../papers/patchgate.md) — v2 用常规 prefill 构造对象清单，结合 ESI/EDE 与图像贡献门控。
 - [DiVE](../papers/dive.md) — 在单次前向内解耦层内视觉证据，构造语言先验参考做对比解码。
 - [Attention-Guided Switching (AGS)](../papers/attention-guided-switching.md) — 以视觉—文本注意力比在显式逻辑与潜在感知之间动态路由。
 - [Risk-aware Selective Prompting (RSP)](../papers/risk-aware-selective-prompting.md) — 用校准集学习层级风险分数，只在高风险输入上追加视觉描述提示。
@@ -58,6 +58,7 @@ tags:
 
 ## Benchmark 与 Benchmark-guided training
 
+- [HallusionBench](../papers/hallusionbench.md) — 原图、编辑图与无图条件的同题组对照，可分开报告逐题与组内一致性。
 - [HalLoc](../papers/halloc.md) — 幻觉类型与词范围标注，监督检测器可对照生成器状态和独立视觉文本编码。
 - [OSI-Bench](../papers/osi-bench.md) — 关系、静态和动态空间问答，拆分盲测、异常尺度与几何对照。
 - [FINER](../papers/finer.md) — 单项文本反事实与成对 MCQ，正负查询联合 DPO。核对训练信号、题型分布与选项解析。

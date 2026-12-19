@@ -52,11 +52,12 @@ tags:
 
 ### CVPR 主会历史补齐
 
+- [HallusionBench](../papers/hallusionbench.md) 已完成 CVPR 2024 主会历史补齐，含题组分母、人工与自动评分、公开版本核对。
 - [HalLoc](../papers/halloc.md) 已完成 CVPR 2025 主会历史补齐。扩展自然输出的校准和对照准备见 Note。
 - [FINER](../papers/finer.md) 已从历史候选晋升。正文结果、补充协议和发布代码的解码默认值分别登记。
 - [MIOH](../papers/mioh.md) 已完成正文、补充与版本核验。完整题库、代码和许可仍待核。
 - [OSI-Bench](../papers/osi-bench.md) 已晋升，分别核对盲测、异常尺寸和几何信息实验。
-- P2：[VisRes Bench](https://openaccess.thecvf.com/content/CVPR2026/html/Tortei_VisRes_Bench_On_Evaluating_the_Visual_Reasoning_Capabilities_of_VLMs_CVPR_2026_paper.html)。核对图谜及自然图像的推理设置、文本线索残留和数据许可。
+- P2：[VisRes Bench](https://openaccess.thecvf.com/content/CVPR2026/html/Tortei_VisRes_Bench_On_Evaluating_the_Visual_Reasoning_Capabilities_of_VLMs_CVPR_2026_paper.html)。暂缓晋升。CVF 给 33185–33195，IEEE 的 Crossref 元数据给 32957–32967；待核最终出版版及分页关系。
 
 ## NeurIPS 2026官方论文页候选（未精读）
 
@@ -69,7 +70,7 @@ tags:
 | P1 | [Focus Matters](https://neurips.cc/virtual/2026/poster/155092) | [arXiv v2](https://arxiv.org/abs/2604.03556v2)已知；核对 encoder phase、attention-value、同图均值替换与随机对照 |
 | P1 | [HALMES](https://neurips.cc/virtual/2026/poster/153080) | [arXiv v1](https://arxiv.org/abs/2611.09957v1)已有公开入口；核对前驱信息、触发率、真对象误伤和同预算对照 |
 | P2 | [Correction Space Steering](https://neurips.cc/virtual/2026/poster/150994) | 空间学习与坐标预测成本、秩假设和类型外推 |
-| P2 | [VGDPO](https://neurips.cc/virtual/2026/poster/154431) | squeezing定义、视觉重权、监督与chosen/rejected概率轨迹 |
+| P1 | [VGDPO](https://neurips.cc/virtual/2026/poster/154431) | 补 [arXiv v1](https://arxiv.org/abs/2612.24442v1) 和 [作者代码](https://github.com/iLearn-Lab/NeurIPS26-VGDPO)。待核视觉重权、chosen/rejected 概率与预算对齐 |
 | P2 | [PAVE](https://neurips.cc/virtual/2026/poster/150489) | 逐图 prefill 基底与离线激活子空间；比对固定基底、校准划分和等预算 Recall |
 | 原P1更新 | [CORAL](https://neurips.cc/virtual/2026/poster/150874) | 官方入口补齐；OpenReview验证未越过；FDR定理、依赖与对称性待核 |
 
@@ -144,3 +145,7 @@ PMLR 306于2026-09-29公开。本轮完成全卷标题筛选，并对19篇直接
 ## 2026-12-12 待读批次
 
 [ACCV 2026 正式卷与 arXiv 候选](../reading-notes/research-atlas-20261212.md) 登记主会、Workshop 和增量预印本各自的评分与证据缺口。优先核对压缩前后的对象事实变化、辅助门控行为，以及视觉反事实下的先验竞争与冷启动对照。
+
+## 2026-12-19 待读批次
+
+[候选评分与证据缺口](../reading-notes/research-atlas-20261219.md) 优先登记 ORBIT 的跨任务干预、视觉依赖阶段、CrossExam 的前提核验、InVEST 的内部证据转向及多轮历史与视觉对照。
