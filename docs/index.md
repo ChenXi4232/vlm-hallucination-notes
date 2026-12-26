@@ -20,10 +20,10 @@ hide:
 </div>
 
 <div class="stat-grid">
-  <div class="stat-card"><strong>51</strong><span>Deep Paper Notes</span></div>
+  <div class="stat-card"><strong>52</strong><span>Deep Paper Notes</span></div>
   <div class="stat-card"><strong>5</strong><span>核心研究方向</span></div>
   <div class="stat-card"><strong>4</strong><span>干预层级</span></div>
-  <div class="stat-card"><strong>51 / 51</strong><span>官方图/缺图说明 + 实验登记</span></div>
+  <div class="stat-card"><strong>52 / 52</strong><span>官方图/缺图说明 + 实验登记</span></div>
 </div>
 
 ## 研究入口
@@ -68,6 +68,8 @@ flowchart LR
 
 ## 最近接入
 
+- [VCD](papers/vcd.md)：CVPR 2024 主会，原图与噪声图双路解码，核对负类误报及官方代码默认值。
+- [2026-12-26 来源核验](reading-notes/research-atlas-20261226.md)：JMLR 新页、CVPR 官方审稿培训和近期视觉反事实候选。
 - [HallusionBench](papers/hallusionbench.md)：CVPR 2024 主会，对照原图、编辑图与无图，区分逐题和同题组可靠性。
 - [PatchGate v2](papers/patchgate.md)：常规 prefill 构造清单，单列新引入的错误对象与 POPE 负类误报。
 - [2026-12-19 来源核验](reading-notes/research-atlas-20261219.md)：JMLR 新论文页、PatchGate 版本变更与近期预印本候选。

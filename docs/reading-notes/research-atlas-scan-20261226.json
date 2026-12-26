@@ -1,0 +1,1293 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-26",
+  "base_main_commit": "95b2bbc065ab71ad55d635cfc09472b1bde84104",
+  "branch": "automation/research-atlas-20261226",
+  "last_successful_cutoff": "2026-12-19",
+  "last_successful_cutoff_evidence": {
+    "pr": 23,
+    "pages_run": 50426317185,
+    "merge_sha": "95b2bbc065ab71ad55d635cfc09472b1bde84104",
+    "conclusion": "success",
+    "public_url": "https://chenxi4232.github.io/vlm-hallucination-notes/papers/patchgate/",
+    "http_status": 200
+  },
+  "proposed_cutoff": "2026-12-26",
+  "publication_status": "pending_same_branch_pr_merge_deployment_and_public_http",
+  "publication_resolution": "Verify PR merge, same-commit Pages success, and online VCD and report. Preserve independent cursors on access gaps.",
+  "scan_mode": "JMLR release batch, arXiv weekly increment, CVPR historical queue backfill",
+  "scans": [
+    {
+      "venue": "CVPR",
+      "year": 2026,
+      "track": "main",
+      "official_url": "https://openaccess.thecvf.com/CVPR2026?day=all",
+      "official_release_date": "2026-05-23",
+      "first_observed_public_in_ledger": "2026-10-03",
+      "last_checked": "2026-12-19",
+      "status": "official_catalogue_and_dates_rechecked_prior_title_cursor_retained",
+      "scan_cursor": {
+        "unique_titles": 4042,
+        "keyword_hits": 42,
+        "hallucin_title_hits": 39,
+        "coverage": "all title links for fixed regex only; selected official abstracts; MIOH full text and supplement"
+      },
+      "release_date_evidence": "https://openaccess.thecvf.com/menu",
+      "current_unique_html_links": 4042,
+      "access_gap": "Direct CVF catalogue returned 403 this round; prior verified publication dates and title cursors retained.",
+      "last_access_attempt": "2026-12-26"
+    },
+    {
+      "venue": "CVPR",
+      "year": 2025,
+      "track": "main",
+      "official_url": "https://openaccess.thecvf.com/CVPR2025?day=all",
+      "official_release_date": "2025-06-03",
+      "first_observed_public_in_ledger": "2026-10-03",
+      "last_checked": "2026-12-19",
+      "status": "official_catalogue_and_dates_rechecked_prior_title_cursor_retained",
+      "scan_cursor": {
+        "unique_titles": 2871,
+        "keyword_hits": 19,
+        "hallucin_title_hits": 18,
+        "coverage": "all title links for fixed regex only; selected official abstracts; MIOH full text and supplement"
+      },
+      "release_date_evidence": "https://openaccess.thecvf.com/menu",
+      "current_unique_html_links": 2871,
+      "access_gap": "Direct CVF catalogue returned 403 this round; prior verified publication dates and title cursors retained.",
+      "last_access_attempt": "2026-12-26"
+    },
+    {
+      "venue": "CVPR",
+      "year": 2024,
+      "track": "main",
+      "official_url": "https://openaccess.thecvf.com/CVPR2024?day=all",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-10-03",
+      "last_checked": "2026-12-19",
+      "status": "official_catalogue_and_dates_rechecked_prior_title_cursor_retained",
+      "scan_cursor": {
+        "unique_titles": 2716,
+        "keyword_hits": 10,
+        "hallucin_title_hits": 8,
+        "coverage": "all title links for fixed regex only; selected official abstracts; MIOH full text and supplement"
+      },
+      "current_unique_html_links": 2715,
+      "coverage_note": "Historical unique-title counter 2716. Current strict HTML-path unique count 2715. Different count unit; no publication change inferred.",
+      "access_gap": "Direct CVF catalogue returned 403 this round; prior verified publication dates and title cursors retained.",
+      "last_access_attempt": "2026-12-26"
+    },
+    {
+      "venue": "CVPR",
+      "year": 2026,
+      "track": "workshop",
+      "official_url": "https://openaccess.thecvf.com/CVPR2026_workshops/menu",
+      "official_release_date": "2026-05-26",
+      "first_observed_public_in_ledger": null,
+      "last_checked": "2026-12-19",
+      "status": "official_catalogue_and_dates_rechecked_prior_title_cursor_retained",
+      "scan_cursor": null,
+      "release_date_evidence": "https://openaccess.thecvf.com/menu",
+      "access_gap": "Direct CVF catalogue returned 403 this round; prior verified publication dates and title cursors retained.",
+      "last_access_attempt": "2026-12-26"
+    },
+    {
+      "venue": "CVPR",
+      "year": 2026,
+      "track": "findings",
+      "official_url": "https://openaccess.thecvf.com/CVPR2026_findings",
+      "official_release_date": "2026-05-27",
+      "first_observed_public_in_ledger": null,
+      "last_checked": "2026-12-19",
+      "status": "official_catalogue_and_dates_rechecked_prior_title_cursor_retained",
+      "scan_cursor": null,
+      "release_date_evidence": "https://openaccess.thecvf.com/menu",
+      "access_gap": "Direct CVF catalogue returned 403 this round; prior verified publication dates and title cursors retained.",
+      "last_access_attempt": "2026-12-26"
+    },
+    {
+      "venue": "CVPR",
+      "year": 2027,
+      "track": "main",
+      "official_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": null,
+      "last_checked": "2026-12-26",
+      "status": "reviewer_training_announcement_2026_12_18_verified_dates_and_guides_rechecked_no_proceedings",
+      "scan_cursor": null,
+      "publication_evidence": [
+        "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines",
+        "https://cvpr.thecvf.com/Conferences/2027/ReviewerGuidelines",
+        "https://cvpr.thecvf.com/Conferences/2027/ReviewerTrainingMaterial"
+      ]
+    },
+    {
+      "venue": "NeurIPS",
+      "year": 2026,
+      "track": "conference_events",
+      "official_url": "https://neurips.cc/Downloads/2026",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-10-17",
+      "last_checked": "2026-12-26",
+      "status": "official_event_index_9274_formal_index_ends_2025",
+      "scan_cursor": {
+        "unique_events": 9274,
+        "coverage": "equal size to 12-19; same-URL revisions or substitutions not exhausted",
+        "formal_proceedings_index": "https://proceedings.neurips.cc/"
+      }
+    },
+    {
+      "venue": "ICML",
+      "year": 2026,
+      "track": "main",
+      "official_url": "https://proceedings.mlr.press/v306/",
+      "official_release_date": "2026-09-29",
+      "first_observed_public_in_ledger": "2026-10-10",
+      "last_checked": "2026-12-26",
+      "status": "published_no_rescan",
+      "scan_cursor": {
+        "historical_titles": 6552,
+        "historical_direct_abstracts": 19
+      }
+    },
+    {
+      "venue": "ACL",
+      "year": 2026,
+      "track": "main",
+      "official_url": "https://aclanthology.org/events/acl-2026/",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-10-17",
+      "last_checked": "2026-12-26",
+      "status": "existing_2026_event_volumes",
+      "scan_cursor": {
+        "listed_volume_links": 88,
+        "coverage": "current Anthology event listing; no per-volume incremental count baseline"
+      }
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2026,
+      "track": "main",
+      "official_url": "https://aclanthology.org/volumes/2026.emnlp-main/",
+      "official_release_date": "2026-10-24",
+      "first_observed_public_in_ledger": "2026-11-19",
+      "last_checked": "2026-12-26",
+      "status": "visible_volume_count_unchanged",
+      "scan_cursor": {
+        "papers": 2704,
+        "last_id": "2026.emnlp-main.2704"
+      },
+      "release_date_evidence": "Publisher production deployment date from previous ledger, exact public propagation time unknown"
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2026,
+      "track": "findings",
+      "official_url": "https://aclanthology.org/volumes/2026.findings-emnlp/",
+      "official_release_date": "2026-10-24",
+      "first_observed_public_in_ledger": "2026-11-19",
+      "last_checked": "2026-12-26",
+      "status": "visible_volume_count_unchanged",
+      "scan_cursor": {
+        "papers": 2478,
+        "last_id": "2026.findings-emnlp.2478"
+      },
+      "release_date_evidence": "Publisher production deployment date from previous ledger, exact public propagation time unknown"
+    },
+    {
+      "venue": "ACM MM",
+      "year": 2026,
+      "track": "proceedings",
+      "official_url": "https://api.crossref.org/works/10.1145/3767308",
+      "official_release_date": "2026-11-09",
+      "first_observed_public_in_ledger": "2026-11-19",
+      "last_checked": "2026-12-26",
+      "status": "publisher_online_date_rechecked",
+      "scan_cursor": {
+        "historical_dois": 1857,
+        "abstract_coverage": "incomplete"
+      }
+    },
+    {
+      "venue": "ICCV",
+      "year": 2025,
+      "track": "main",
+      "official_url": "https://openaccess.thecvf.com/ICCV2025",
+      "official_release_date": "2025-10-14",
+      "first_observed_public_in_ledger": "2026-10-17",
+      "last_checked": "2026-12-26",
+      "status": "published_existing_index",
+      "scan_cursor": null
+    },
+    {
+      "venue": "ICCV",
+      "year": 2027,
+      "track": "main",
+      "official_url": "https://iccv.thecvf.com/Conferences/2027",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": null,
+      "last_checked": "2026-12-26",
+      "status": "meeting_homepage_no_new_proceedings_verified",
+      "scan_cursor": null
+    },
+    {
+      "venue": "AAAI",
+      "year": 2026,
+      "track": "main",
+      "official_url": "https://aaai.org/proceeding/aaai-40-2026/",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-10-17",
+      "last_checked": "2026-12-26",
+      "status": "issue_list_public",
+      "scan_cursor": null
+    },
+    {
+      "venue": "AAAI",
+      "year": 2027,
+      "track": "main",
+      "official_url": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": null,
+      "last_checked": "2026-12-26",
+      "status": "decision_and_camera_ready_dates_elapsed_no_public_main_batch_verified",
+      "scan_cursor": null,
+      "publication_evidence": [
+        "https://openreview.net/group?id=AAAI.org/2027/Conference",
+        "https://ojs.aaai.org/index.php/AAAI/issue/archive"
+      ],
+      "access_gap": "OJS public archive through AAAI-26 technical tracks; 2027 OpenReview group shell accessible, no formal article batch verified."
+    },
+    {
+      "venue": "ICLR",
+      "year": 2026,
+      "track": "main",
+      "official_url": "https://iclr.cc/virtual/2026/papers.html",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-11-19",
+      "last_checked": "2026-11-28",
+      "status": "official_paper_index_public",
+      "scan_cursor": null
+    },
+    {
+      "venue": "ICLR",
+      "year": 2027,
+      "track": "main",
+      "official_url": "https://openreview.net/group?id=ICLR.cc/2027/Conference",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": null,
+      "last_checked": "2026-12-26",
+      "status": "final_decision_date_elapsed_no_public_accepted_batch_verified",
+      "scan_cursor": null,
+      "access_gap": "Official papers shell accessible; no per-paper URLs visible. OpenReview venue group publicly reachable; proceedings release unverified.",
+      "publication_evidence": [
+        "https://iclr.cc/Conferences/2027/Dates",
+        "https://iclr.cc/virtual/2027/papers.html"
+      ]
+    },
+    {
+      "venue": "IJCAI",
+      "year": 2026,
+      "track": "main",
+      "official_url": "https://ijcai.org/proceedings/2026/",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-11-19",
+      "last_checked": "2026-12-26",
+      "status": "published_existing_index",
+      "scan_cursor": {
+        "unique_numeric_paths": 974,
+        "coverage": "official listing only, no historical item comparison"
+      }
+    },
+    {
+      "venue": "ECCV",
+      "year": 2026,
+      "track": "main",
+      "official_url": "https://eccv.ecva.net/Conferences/2026",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-11-19",
+      "last_checked": "2026-12-26",
+      "status": "published_previous_coverage_retained",
+      "scan_cursor": null
+    },
+    {
+      "venue": "IJCV",
+      "year": 2026,
+      "track": "online_article",
+      "official_url": "https://link.springer.com/article/10.1007/s11263-026-03118-1",
+      "official_release_date": "2026-11-10",
+      "first_observed_public_in_ledger": "2026-11-21",
+      "last_checked": "2026-11-21",
+      "status": "prior_online_article_record_preserved",
+      "scan_cursor": null
+    },
+    {
+      "venue": "JMLR",
+      "year": 2026,
+      "track": "online",
+      "official_url": "https://jmlr.org/papers/v27/",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-11-19",
+      "last_checked": "2026-12-26",
+      "status": "release_batch_7_new_article_urls",
+      "scan_cursor": {
+        "previous_unique_paper_pages": 278,
+        "current_unique_paper_pages": 285,
+        "new_titles": 7,
+        "new_abstracts": 7,
+        "coverage": "URL set difference from reconstructed previous snapshot; same-URL changes unverified"
+      }
+    },
+    {
+      "venue": "TPAMI",
+      "year": 2026,
+      "track": "early_access",
+      "official_url": "https://www.computer.org/csdl/journal/tp/early-access",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": null,
+      "last_checked": "2026-12-26",
+      "status": "article_coverage_unverified",
+      "scan_cursor": null
+    },
+    {
+      "venue": "Artificial Intelligence",
+      "year": 2026,
+      "track": "articles_in_press",
+      "official_url": "https://www.sciencedirect.com/journal/artificial-intelligence/articles-in-press",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": null,
+      "last_checked": "2026-12-26",
+      "status": "public_index_access_gap",
+      "scan_cursor": null
+    },
+    {
+      "venue": "IJCV",
+      "year": 2026,
+      "track": "online_first",
+      "official_url": "https://link.springer.com/journal/11263/online-first",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": null,
+      "last_checked": "2026-12-26",
+      "status": "online_first_list_coverage_gap",
+      "scan_cursor": null,
+      "access_gap": "Online First listing returned 503. Earlier confirmed article records retained."
+    },
+    {
+      "venue": "ACL",
+      "year": 2027,
+      "track": "main",
+      "official_url": "https://2027.aclweb.org/calls/main/",
+      "last_checked": "2026-12-26",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": null,
+      "status": "joint_tutorial_call_published_2026_12_24_main_arr_unchanged",
+      "scan_cursor": null
+    },
+    {
+      "venue": "ACCV",
+      "year": 2026,
+      "track": "main",
+      "official_url": "https://openaccess.thecvf.com/ACCV2026?day=all",
+      "official_release_date": "2026-12-07",
+      "release_date_evidence": "https://openaccess.thecvf.com/menu",
+      "first_observed_public_in_ledger": "2026-12-12",
+      "last_checked": "2026-12-19",
+      "status": "publisher_release_stamp_rechecked_previous_scan_retained",
+      "scan_cursor": {
+        "unique_paper_links": 373,
+        "workshop_indexes": null,
+        "title_keyword_hits": 23,
+        "abstracts_verified": 22,
+        "coverage": "visible CVF title lists; targeted official abstracts, no full abstract census"
+      },
+      "access_gap": "Direct CVF catalogue returned 403 this round; prior verified publication dates and title cursors retained.",
+      "last_access_attempt": "2026-12-26"
+    },
+    {
+      "venue": "ACCV",
+      "year": 2026,
+      "track": "workshop",
+      "official_url": "https://openaccess.thecvf.com/ACCV2026_workshops/menu",
+      "official_release_date": "2026-12-07",
+      "release_date_evidence": "https://openaccess.thecvf.com/menu",
+      "first_observed_public_in_ledger": "2026-12-12",
+      "last_checked": "2026-12-19",
+      "status": "publisher_release_stamp_rechecked_previous_scan_retained",
+      "scan_cursor": {
+        "unique_paper_links": 85,
+        "workshop_indexes": {
+          "/ACCV2026_workshops/AECV-2026": 1,
+          "/ACCV2026_workshops/CV4DC": 6,
+          "/ACCV2026_workshops/EMV-UNE": 2,
+          "/ACCV2026_workshops/HUFPEI": 7,
+          "/ACCV2026_workshops/MADiMa": 10,
+          "/ACCV2026_workshops/MLCSA2026": 10,
+          "/ACCV2026_workshops/MM4SciReal": 7,
+          "/ACCV2026_workshops/SmallData-CV": 19,
+          "/ACCV2026_workshops/Subspaces": 9,
+          "/ACCV2026_workshops/TrustFMI": 11,
+          "/ACCV2026_workshops/WBA2026": 4
+        },
+        "title_keyword_hits": 4,
+        "abstracts_verified": 4,
+        "coverage": "visible CVF title lists; targeted official abstracts, no full abstract census"
+      },
+      "access_gap": "Direct CVF catalogue returned 403 this round; prior verified publication dates and title cursors retained.",
+      "last_access_attempt": "2026-12-26"
+    },
+    {
+      "venue": "ICML",
+      "year": 2027,
+      "track": "main",
+      "official_url": "https://icml.cc/Conferences/2027/Dates",
+      "official_release_date": null,
+      "first_observed_public_in_ledger": null,
+      "last_checked": "2026-12-26",
+      "status": "submission_calendar_only",
+      "scan_cursor": null
+    }
+  ],
+  "arxiv_incremental": {
+    "announcement_counts": {
+      "CV": {
+        "2026-12-25": [
+          153,
+          153
+        ],
+        "2026-12-24": [
+          167,
+          167
+        ],
+        "2026-12-23": [
+          203,
+          203
+        ],
+        "2026-12-22": [
+          477,
+          477
+        ],
+        "2026-12-21": [
+          200,
+          200
+        ]
+      },
+      "AI": {
+        "2026-12-25": [
+          240,
+          240
+        ],
+        "2026-12-24": [
+          251,
+          251
+        ],
+        "2026-12-23": [
+          288,
+          288
+        ],
+        "2026-12-22": [
+          561,
+          561
+        ],
+        "2026-12-21": [
+          268,
+          268
+        ]
+      },
+      "CL": {
+        "2026-12-25": [
+          130,
+          130
+        ],
+        "2026-12-24": [
+          130,
+          130
+        ],
+        "2026-12-23": [
+          114,
+          114
+        ],
+        "2026-12-22": [
+          251,
+          251
+        ],
+        "2026-12-21": [
+          112,
+          112
+        ]
+      }
+    },
+    "unique_arxiv_ids": 2966,
+    "candidates": [
+      {
+        "arxiv_id": "2612.40377",
+        "title": "Attending Yet Hallucinating: Inhibitory Evidence Deficits in Vision-language Models",
+        "announcement_index_date": "2026-12-25",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-24T05:53:32Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.40377v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "P1",
+        "short_title": "Attending Yet Hallucinating",
+        "scores": [
+          5,
+          5,
+          3,
+          3,
+          3,
+          5
+        ],
+        "reason": "相关区域的相反候选及抑制证据。需核 token contribution、干预归因、同候选和随机 token 对照。"
+      },
+      {
+        "arxiv_id": "2612.41301",
+        "title": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
+        "announcement_index_date": "2026-12-25",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-24T17:33:01Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.41301v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "交互图谜能力，摘要没有直接的图像事实错误或视觉反事实诊断。"
+      },
+      {
+        "arxiv_id": "2612.38465",
+        "title": "OASIS: An Open-dimension Assessment System for Image Scoring via Definition-Driven Visual Evidence Learning",
+        "announcement_index_date": "2026-12-24",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-23T07:13:22Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.38465v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "图像美学评分，不以生成回答事实为评价单位。"
+      },
+      {
+        "arxiv_id": "2612.36975",
+        "title": "Ossa: A compact vision-language model trained on 2.36 million question-answer pairs for musculoskeletal radiograph interpretation",
+        "announcement_index_date": "2026-12-23",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-22T13:01:35Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.36975v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "医疗模型发布，摘要未分解幻觉机制。"
+      },
+      {
+        "arxiv_id": "2612.36647",
+        "title": "Open-World 4D Visual Grounding in Dynamic Point Cloud Sequences",
+        "announcement_index_date": "2026-12-23",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-22T09:40:36Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.36647v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "动态三维点云定位，未给出语言输出幻觉检验。"
+      },
+      {
+        "arxiv_id": "2612.34736",
+        "title": "Evolving Prompts with Visual Evidence for Abnormality Grounding in Rare Neurological Diseases",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-21T13:11:11Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.34736v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "罕见疾病病变定位，缺通用视觉证据验证。"
+      },
+      {
+        "arxiv_id": "2612.34602",
+        "title": "Where Medical Responses First Go Wrong: Logic-Threaded Semantic Tree for Hallucination Detection and Correction",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-21T11:51:33Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.34602v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "医疗文本纠正，优先已有明确输入反事实的候选。"
+      },
+      {
+        "arxiv_id": "2612.34588",
+        "title": "Standard Evaluation Metrics for Generative Image Models Do Not Isolate and May Reward Hallucinations",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-21T11:44:12Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.34588v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "生成图像的失真与语义遗漏，区别于图像条件文本事实。"
+      },
+      {
+        "arxiv_id": "2612.34553",
+        "title": "The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-21T11:20:13Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.34553v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "P1",
+        "short_title": "The Relevance Trap",
+        "scores": [
+          5,
+          5,
+          3,
+          3,
+          4,
+          5
+        ],
+        "reason": "在负例上追踪裁剪前正确、裁剪后误报的转移。需核同预算随机裁剪、图像条件与跨骨干。"
+      },
+      {
+        "arxiv_id": "2612.34290",
+        "title": "Arbiter: Preventing Destructive Escalation in Visual Grounding via Preservation-First Selection",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-21T08:36:05Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.34290v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "P1",
+        "short_title": "Arbiter",
+        "scores": [
+          4,
+          4,
+          2,
+          3,
+          3,
+          5
+        ],
+        "reason": "单列替换正确框造成的损失，值得核对风险控制的校准假设、交叉模型与呼叫预算。"
+      },
+      {
+        "arxiv_id": "2612.33710",
+        "title": "Talked Out of What They See? Peer Conformity in Vision-Language Models Interpreting Medical Images",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-20T22:43:15Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.33710v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "P2",
+        "short_title": "Talked Out of What They See?",
+        "scores": [
+          4,
+          4,
+          3,
+          3,
+          2,
+          4
+        ],
+        "reason": "固定意见票数、替换解释，单列纠正率及误伤率。需核脚本、作者解释构造、独立视觉判断。"
+      },
+      {
+        "arxiv_id": "2612.33263",
+        "title": "CounterSign: Selective Correction of Object Hallucinations in Large Vision-Language Models Using Internal Signals",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-20T13:50:11Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.33263v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "P1",
+        "short_title": "CounterSign",
+        "scores": [
+          5,
+          4,
+          2,
+          3,
+          3,
+          5
+        ],
+        "reason": "用文本生成状态报警，再用图像证据决定是否修正。需核固定前缀误伤、真实覆盖、阈值外推和预算。"
+      },
+      {
+        "arxiv_id": "2612.33199",
+        "title": "SpecGround: Agentic Visual Grounding via Dual-Graph Reasoning and Spectral Candidate Modeling",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-20T12:36:43Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.33199v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "工具式定位，未给出生成幻觉的直接可迁移对照。"
+      },
+      {
+        "arxiv_id": "2612.32899",
+        "title": "Not Every ROI Is Reliable Evidence: Graph-Guided Counterfactual Calibration for Medical Hallucination Mitigation in Multimodal Large Language Models",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-20T05:53:08Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.32899v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "P2",
+        "short_title": "Med-GraphCURE",
+        "scores": [
+          4,
+          4,
+          2,
+          3,
+          2,
+          4
+        ],
+        "reason": "按关键区域构造视觉反事实。需核 MedSAM 地域错配、ROI 语义偏差和外部开销。"
+      },
+      {
+        "arxiv_id": "2612.32791",
+        "title": "Look Before You Code: Visual Priors for Agentic Image Generation",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-13T07:21:53Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.32791v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "Agent 图像生产流程，非视觉事实生成检测。"
+      },
+      {
+        "arxiv_id": "2612.32219",
+        "title": "LiMo: Cross-Scale Collaboration for Mitigating Hallucinations in Large Vision-Language Models",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-19T14:33:07Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.32219v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "多模型协作开销及独立控制尚待核，本轮优先冻结单模型证据。"
+      },
+      {
+        "arxiv_id": "2612.31439",
+        "title": "Visual Dependence and Answer-Order Bias in Vision-Language Models for Echocardiographic Question Answering",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-18T13:24:48Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.31439v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "P1",
+        "short_title": "Visual Dependence and Answer-Order Bias",
+        "scores": [
+          5,
+          4,
+          3,
+          4,
+          3,
+          5
+        ],
+        "reason": "文本、单帧、多帧、错配和选项顺序控制。需核盲测口径、病人聚类区间及通用任务迁移。"
+      },
+      {
+        "arxiv_id": "2612.32055",
+        "title": "FoRSE: Foreground-Guided Residual Spatiotemporal Enhancement for Mitigating Temporal Hallucinations in Video-LLMs",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-19T08:41:25Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.32055v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "P2",
+        "short_title": "FoRSE",
+        "scores": [
+          4,
+          4,
+          2,
+          3,
+          2,
+          4
+        ],
+        "reason": "视频时序证据的保留与读出可区分，需核时间反转、相同帧预算与空间差异对照。"
+      },
+      {
+        "arxiv_id": "2612.29883",
+        "title": "Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models",
+        "announcement_index_date": "2026-12-21",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-18T02:12:35Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.29883v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "分割蒸馏任务，未直接测试事实忠实度。"
+      },
+      {
+        "arxiv_id": "2612.40621",
+        "title": "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization",
+        "announcement_index_date": "2026-12-25",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-24T08:59:48Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.40621v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "文本 SQL 结构生成，缺视觉条件。"
+      },
+      {
+        "arxiv_id": "2612.39299",
+        "title": "Using Epistemic Observability in Agentic Systems for Combating Hallucinations",
+        "announcement_index_date": "2026-12-24",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-08-31T20:20:20Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.39299v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "Agent 工作流可靠性，缺 VLM 条件反事实。"
+      },
+      {
+        "arxiv_id": "2612.37344",
+        "title": "Keep the Whole in Mind: Metacognition-guided Visual Evidence Selection for Edge--Cloud Inference",
+        "announcement_index_date": "2026-12-23",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-22T15:53:17Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.37344v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "云边证据选取重在系统预算，无直接对象错误诊断。"
+      },
+      {
+        "arxiv_id": "2612.35248",
+        "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-21T17:15:22Z"
+          },
+          {
+            "version": "v2",
+            "submitted_utc": "2026-12-23T14:50:06Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.35248v2",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "综合自演化训练，缺独立图像条件的幻觉证据。"
+      },
+      {
+        "arxiv_id": "2612.32432",
+        "title": "$π_0$ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-19T17:30:25Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.32432v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "P2",
+        "short_title": "Answer Collapse Certificates",
+        "scores": [
+          3,
+          4,
+          2,
+          2,
+          4,
+          4
+        ],
+        "reason": "只有不同实体具有唯一不同真值时，回答碰撞才给错误数下界。需核匹配证明与图像问题中大量合法共享答案。"
+      },
+      {
+        "arxiv_id": "2612.33133",
+        "title": "Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-20T11:02:35Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.33133v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "文本多代理辩论，缺视觉变量。"
+      },
+      {
+        "arxiv_id": "2612.32883",
+        "title": "VeriWeb-RL: Agentic Reinforcement Learning for Multimodal Web Generation with Verifiable Rewards",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-20T05:33:16Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.32883v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "网页交互训练，缺静态视觉事实比较。"
+      },
+      {
+        "arxiv_id": "2612.29676",
+        "title": "Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases",
+        "announcement_index_date": "2026-12-21",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-17T21:12:59Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.29676v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "代码依赖包幻觉，缺图像条件。"
+      },
+      {
+        "arxiv_id": "2612.34542",
+        "title": "Detecting Hallucinations on the Fly with Ensembles of Linear Probes",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-21T11:13:14Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.34542v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "P2",
+        "short_title": "FLEET",
+        "scores": [
+          3,
+          4,
+          2,
+          3,
+          4,
+          4
+        ],
+        "reason": "线性 probe 可累积早期分数。需核词位可比性和哪些 probe 能分开语言与视觉。"
+      },
+      {
+        "arxiv_id": "2612.34434",
+        "title": "Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-21T10:00:16Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.34434v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "P2",
+        "short_title": "HeadAxis",
+        "scores": [
+          3,
+          4,
+          2,
+          3,
+          3,
+          4
+        ],
+        "reason": "文本上下文用 head 输出探测，需要冻结图像和共同先验条件验证是否可迁移。"
+      },
+      {
+        "arxiv_id": "2612.34127",
+        "title": "A Multimodal LLM-as-Judge System with Calibrated Ensembling for the Analogy Evaluation Challenge",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-21T06:34:18Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.34127v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "类比评估的多模型裁判，未有直接幻觉标签对照。"
+      },
+      {
+        "arxiv_id": "2612.33513",
+        "title": "How Reliable Are LLMs on Arabic Content? A Survey of Hallucination",
+        "announcement_index_date": "2026-12-22",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-20T17:44:18Z"
+          }
+        ],
+        "official_url": "https://arxiv.org/abs/2612.33513v1",
+        "verified_depth": "official abstract and revision history",
+        "source_status": "preprint",
+        "disposition": "filtered_by_scope_or_priority",
+        "scores": null,
+        "reason": "阿语 LLM 综述，当前不含直接视觉机制证据。"
+      }
+    ],
+    "coverage": "cs.CV/cs.AI/cs.CL visible 12-21 to 12-25 title lists and 31 official abstracts/version histories; excludes same-URL edits and other categories"
+  },
+  "jmlr_release_batch": [
+    {
+      "title": "A Moment-Assisted Approach for Improving Subsampling-Based MLE with Large-Scale Data",
+      "official_url": "https://jmlr.org/papers/v27/24-1272.html",
+      "venue": "JMLR",
+      "year": 2026,
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-12-26",
+      "last_checked": "2026-12-26",
+      "verified_depth": "official title and abstract",
+      "disposition": "filtered_by_scope",
+      "reason": "正式摘要未建立可直接迁移到视觉语言幻觉的验证协议。"
+    },
+    {
+      "title": "Probably Approximately Correct Federated Learning",
+      "official_url": "https://jmlr.org/papers/v27/24-1799.html",
+      "venue": "JMLR",
+      "year": 2026,
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-12-26",
+      "last_checked": "2026-12-26",
+      "verified_depth": "official title and abstract",
+      "disposition": "filtered_by_scope",
+      "reason": "正式摘要未建立可直接迁移到视觉语言幻觉的验证协议。"
+    },
+    {
+      "title": "Enhancing Causal Effect Estimation with Diffusion-Generated Data",
+      "official_url": "https://jmlr.org/papers/v27/25-0717.html",
+      "venue": "JMLR",
+      "year": 2026,
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-12-26",
+      "last_checked": "2026-12-26",
+      "verified_depth": "official title and abstract",
+      "disposition": "filtered_by_scope",
+      "reason": "扩散生成反事实结果用于观测数据因果估计。代理充分性需独立验证，未给视觉语义操控。"
+    },
+    {
+      "title": "Error Bounds and Optimal Schedules for Masked Diffusions with Factorized Approximations",
+      "official_url": "https://jmlr.org/papers/v27/25-2766.html",
+      "venue": "JMLR",
+      "year": 2026,
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-12-26",
+      "last_checked": "2026-12-26",
+      "verified_depth": "official title and abstract",
+      "disposition": "filtered_by_scope",
+      "reason": "正式摘要未建立可直接迁移到视觉语言幻觉的验证协议。"
+    },
+    {
+      "title": "LocalKMeans: Convergence of Lloyd’s Algorithm with Distributed Local Iterations",
+      "official_url": "https://jmlr.org/papers/v27/25-2787.html",
+      "venue": "JMLR",
+      "year": 2026,
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-12-26",
+      "last_checked": "2026-12-26",
+      "verified_depth": "official title and abstract",
+      "disposition": "filtered_by_scope",
+      "reason": "正式摘要未建立可直接迁移到视觉语言幻觉的验证协议。"
+    },
+    {
+      "title": "PILA: Physics-Informed Low Rank Augmentation for Interpretable Earth Observation",
+      "official_url": "https://jmlr.org/papers/v27/25-3154.html",
+      "venue": "JMLR",
+      "year": 2026,
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-12-26",
+      "last_checked": "2026-12-26",
+      "verified_depth": "official title and abstract",
+      "disposition": "filtered_by_scope",
+      "reason": "正式摘要未建立可直接迁移到视觉语言幻觉的验证协议。"
+    },
+    {
+      "title": "Spectral Representation-based Reinforcement Learning",
+      "official_url": "https://jmlr.org/papers/v27/25-3174.html",
+      "venue": "JMLR",
+      "year": 2026,
+      "official_release_date": null,
+      "first_observed_public_in_ledger": "2026-12-26",
+      "last_checked": "2026-12-26",
+      "verified_depth": "official title and abstract",
+      "disposition": "filtered_by_scope",
+      "reason": "强化学习的谱表示，摘要未给图像证据或语言先验的实验映射。"
+    }
+  ],
+  "counts": {
+    "new_candidate_count": 11,
+    "new_queue": 11,
+    "filtered_keyword_or_batch": 27,
+    "historical_notes_added": 1,
+    "existing_notes_version_updated": 0
+  },
+  "deduplicated": [
+    {
+      "slug": "patchgate",
+      "arxiv_id": "2608.21819",
+      "version": "v2",
+      "added_at": "2026-09-05",
+      "disposition": "already_merged_and_public",
+      "pr": 23
+    }
+  ],
+  "promotions": [
+    {
+      "slug": "vcd",
+      "title": "Mitigating Object Hallucinations in Large Vision-Language Models through Visual Contrastive Decoding",
+      "title_aliases": [
+        "VCD",
+        "Visual Contrastive Decoding"
+      ],
+      "venue": "CVPR 2024 main",
+      "arxiv_id": "2311.16922",
+      "version": "v1",
+      "doi": "10.1109/CVPR52733.2024.01316",
+      "scores": [
+        5,
+        4,
+        2,
+        4,
+        4,
+        5
+      ],
+      "review_state": "automated",
+      "official_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Leng_Mitigating_Object_Hallucinations_in_Large_Vision-Language_Models_through_Visual_Contrastive_CVPR_2024_paper.pdf",
+      "code_commit": "d6568ff81b8fd306a49e630df44f2db5c2300191",
+      "verified_depth": "indexed CVF full paper, complete author arXiv appendices A–E, publisher DOI metadata, code and data",
+      "access_gap": "standalone CVF supplemental URL returned 403, author appendix used and identified"
+    }
+  ],
+  "held": [
+    {
+      "title": "VisRes Bench: On Evaluating the Visual Reasoning Capabilities of VLMs",
+      "source_status": "CVPR 2026 main",
+      "arxiv_id": "2512.21194",
+      "version": "v1",
+      "official_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Tortei_VisRes_Bench_On_Evaluating_the_Visual_Reasoning_Capabilities_of_VLMs_CVPR_2026_paper.html",
+      "doi": "10.1109/cvpr54509.2026.03095",
+      "publisher_record": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03095",
+      "scores": [
+        4,
+        4,
+        2,
+        4,
+        4,
+        4
+      ],
+      "disposition": "hold_bibliographic_discrepancy",
+      "reason": "CVF accepted-version page range 33185–33195, publisher DOI deposit 32957–32967. Title and author match; final IEEE pagination mapping unverified."
+    }
+  ]
+}
