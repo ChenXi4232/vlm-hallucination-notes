@@ -31,6 +31,7 @@ tags:
 
 ## 关键阅读
 
+- [VCD](../papers/vcd.md)：POPE 的 F1 与负例误报可以同时上升，建议按数据源与采样方式分列。
 - [HallusionBench](../papers/hallusionbench.md)：联合逐题、逐图和同题组正确率，单列编辑图与无图拒答。
 - [HalLoc](../papers/halloc.md)：分开报告类型、词范围和正类校准。Caption 的标注密度远低于 VQA，须按长度与类别基率分层。
 - [OSI-Bench](../papers/osi-bench.md)：用盲测、异常尺度视频与几何真值对照拆分空间错误。

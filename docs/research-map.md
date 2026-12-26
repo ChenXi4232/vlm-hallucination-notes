@@ -40,6 +40,7 @@ flowchart TD
 
 ## 推荐阅读顺序
 
+- [VCD](papers/vcd.md) 给出全图噪声的双分支解码基线。与 [M3ID](papers/m3id.md) 的图像条件对照和 [VISOR](papers/visor.md) 的属性边际一起读，按同前缀核对负支的语义。
 - [HallusionBench](papers/hallusionbench.md) 固定题目、改变视觉条件，再与 [FINER](papers/finer.md) 固定图像的文本替换一起读。记录逐题组转移、编辑图风险和无图拒答。
 - 对局部幻觉先读 [HalLoc](papers/halloc.md) 的四类 span 和长描述漏检，再用 [VisER](papers/viser.md) 与 [PAS](papers/pas-prelim-attention-score.md) 的对象词协议对齐比较。固定回复后以同图对照确认视觉依赖。
 - [OSI-Bench](papers/osi-bench.md) 补充位置、尺度与自运动的诊断。先评估感知与对象匹配，再用真实几何量与公式区分计算错。

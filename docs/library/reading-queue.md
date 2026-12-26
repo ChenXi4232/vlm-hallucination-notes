@@ -52,6 +52,7 @@ tags:
 
 ### CVPR 主会历史补齐
 
+- [VCD](../papers/vcd.md) 已完成 CVPR 2024 主会历史补齐。正文设置与作者脚本默认参数分别登记。
 - [HallusionBench](../papers/hallusionbench.md) 已完成 CVPR 2024 主会历史补齐，含题组分母、人工与自动评分、公开版本核对。
 - [HalLoc](../papers/halloc.md) 已完成 CVPR 2025 主会历史补齐。扩展自然输出的校准和对照准备见 Note。
 - [FINER](../papers/finer.md) 已从历史候选晋升。正文结果、补充协议和发布代码的解码默认值分别登记。
@@ -149,3 +150,7 @@ PMLR 306于2026-09-29公开。本轮完成全卷标题筛选，并对19篇直接
 ## 2026-12-19 待读批次
 
 [候选评分与证据缺口](../reading-notes/research-atlas-20261219.md) 优先登记 ORBIT 的跨任务干预、视觉依赖阶段、CrossExam 的前提核验、InVEST 的内部证据转向及多轮历史与视觉对照。
+
+## 2026-12-26 待读批次
+
+[本轮评分与证据缺口](../reading-notes/research-atlas-20261226.md) 优先登记视觉裁剪引发的误报、区域内证据竞争、选择性修复和选项顺序对照。

@@ -53,6 +53,7 @@ nav:
           - LEAD: papers/lead-entropy-aware-decoding.md
           - VisER: papers/viser.md
           - First Logit Boosting: papers/first-logit-boosting.md
+          - VCD: papers/vcd.md
           - PatchGate: papers/patchgate.md
           - DiVE: papers/dive.md
           - Risk-aware Selective Prompting: papers/risk-aware-selective-prompting.md
@@ -149,6 +150,7 @@ nav:
       - 2026-11-19 来源核验: reading-notes/research-atlas-20261119.md
       - 2026-11-21 来源核验: reading-notes/research-atlas-20261121.md
       - 2026-11-28 来源核验: reading-notes/research-atlas-20261128.md
+      - 2026-12-26 来源核验: reading-notes/research-atlas-20261226.md
       - 2026-12-19 来源核验: reading-notes/research-atlas-20261219.md
       - 2026-12-12 来源核验: reading-notes/research-atlas-20261212.md
       - 2026-12-05 来源核验: reading-notes/research-atlas-20261205.md
