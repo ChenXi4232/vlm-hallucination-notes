@@ -31,6 +31,7 @@ tags:
 
 ## 关键阅读
 
+- [Devils in Middle Layers](../papers/devils-in-middle-layers.md) · 干预强度增加时并报 CHAIR、对象 F1 与真实对象覆盖，见 CVF Table 2 和 arXiv v3 Table 12。
 - [VCD](../papers/vcd.md)：POPE 的 F1 与负例误报可以同时上升，建议按数据源与采样方式分列。
 - [HallusionBench](../papers/hallusionbench.md)：联合逐题、逐图和同题组正确率，单列编辑图与无图拒答。
 - [HalLoc](../papers/halloc.md)：分开报告类型、词范围和正类校准。Caption 的标注密度远低于 VQA，须按长度与类别基率分层。

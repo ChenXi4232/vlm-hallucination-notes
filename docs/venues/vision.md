@@ -7,6 +7,7 @@ tags:
 
 # CVPR / ICCV / ECCV
 
+- [Devils in Middle Layers](../papers/devils-in-middle-layers.md) · CVPR 2025 主会，中层视觉注意力诊断、对象检测和推理干预。
 - [VCD](../papers/vcd.md) — CVPR 2024 主会，原图与噪声图的词级对比解码。
 - [HallusionBench](../papers/hallusionbench.md) — CVPR 2024 主会，用原图、编辑图和无图问答做分组视觉诊断。
 - [HalLoc](../papers/halloc.md) — CVPR 2025 主会，分类型词级定位与独立视觉文本检测。
@@ -33,6 +34,7 @@ tags:
 
 | 问题 → 阅读顺序 | 方法族 | 已有证据 | 必查局限 | 可复现基线 / 关系依据 |
 |---|---|---|---|---|
+| 中层视觉增益能否保留真实对象 → [Devils in Middle Layers](../papers/devils-in-middle-layers.md) → [Reallocating Attention](../papers/reallocating-attention.md) | 单分支注意力编辑 | CVF Table 2 显示 CHAIR 降低且 F1 近似持平；arXiv v3 Table 12 显示更强增益牺牲 F1 | 图像键注意力是代理，需检验长度、对象召回与层切片端点 | 共享 CHAIR 与图像注意力编辑问题；分别从两篇正文的缓解实验核对强度与位置 |
 | 扰动图能否改善原图预测 → [VCD](../papers/vcd.md) → [M3ID](../papers/m3id.md) | 图像条件对比解码 | VCD Table 1 的 F1、precision、recall；公开代码可核候选 mask | 噪声破坏语义，负例误报可增加，两个分支有额外成本 | 同一问题为词级视觉条件重排，PatchGate Table 3 直接比较两者 |
 | 同题换图能否可靠改答 → [HallusionBench](../papers/hallusionbench.md) → [FINER](../papers/finer.md) | 图像反事实 / 文本最小对 | HallusionBench Table 2 的 qAcc 与 aAcc，FINER Table 1 的成对准确率 | 题组长度、无图拒答和编辑伪迹 | 同属成对事实核验，干预轴不同。可复用原图/编辑图/无图和输入不变对照 |
 | 哪些词出错、错在哪里 → [HalLoc](../papers/halloc.md) → [PAS](../papers/pas-prelim-attention-score.md) | 监督 span 检测 / attention 分数 | HalLoc Tables 4、6，分类型 F1 及生成器 log-prob 对照 | 合成构数、稀疏类别、双向上下文与自然迁移 | 相同问题为对象词定位；在同图同 span 上比较独立检测、log-prob 和 PAS |
@@ -49,4 +51,4 @@ tags:
 | 正交子空间能否避免误伤 → [Beyond Global Editing](../papers/beyond-global-editing.md) → [HulluEdit](../papers/hulluedit.md) | 逐样本低秩投影 / 在线逐token收缩 | HulluEdit Table 4组件消融、Supplement Table 9 Recall | 代数保护不等于语义保护；论文—代码gate差异 | 本站按低秩编辑问题组织；不宣称机制等价 |
 | 偏好优化数据从哪里来 → [OPA-DPO](../papers/opa-dpo.md) | Training / Alignment | Note登记on-policy偏好数据和比较 | 数据来源、模型policy匹配和recall | 与无需参数训练方法不直接比成本 |
 
-PTI与FLB共享“早期证据如何影响后续输出”的问题，但本轮未发现直接互引，也没有证据证明二者机制等价。AdaIAT与HulluEdit分别增加prefix注意和在线子空间两条路线；阅读时先查主表、失败条件与代码边界。最新论文集、来源与 CVPR 2027 指南核对见 [2026-12-26 核验](../reading-notes/research-atlas-20261226.md)。
+PTI与FLB共享“早期证据如何影响后续输出”的问题，但本轮未发现直接互引，也没有证据证明二者机制等价。AdaIAT与HulluEdit分别增加prefix注意和在线子空间两条路线；阅读时先查主表、失败条件与代码边界。最新论文集、来源与 CVPR 2027 指南核对见 [2027-01-02 核验](../reading-notes/research-atlas-20270102.md)。

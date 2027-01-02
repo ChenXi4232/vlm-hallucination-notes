@@ -36,6 +36,7 @@ flowchart TD
 |---|---|---|
 | [OSI-Bench](../papers/osi-bench.md) | 输入与评测层 | 盲测、尺度反事实、几何信息消融 |
 | [FINER](../papers/finer.md) | 查询事实与答案偏好、LoRA q_proj / v_proj | 同图正负成对 MCQ 与细粒度 DPO |
+| [Devils in Middle Layers](../papers/devils-in-middle-layers.md) | 注意力头与图像键层 | 中层视觉注意分布用于诊断；跨头分数增益与对象保留的强度消融 |
 | [VCD](../papers/vcd.md) | 输入与 logit 层 | 原图/噪声图对比及原图候选裁剪 |
 | [HallusionBench](../papers/hallusionbench.md) | 输入与评测层 | 原图、编辑图、无图题组及二元行为分型 |
 | [HalLoc](../papers/halloc.md) | 评测层、独立检测器的 token 表示 | 合成词级分型、监督检测和分类型校准 |

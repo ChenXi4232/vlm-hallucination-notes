@@ -24,6 +24,7 @@ description: 可公开、已整理的论文阅读记录
 - [2026-11-19：CVPR 精读、EMNLP 批次与复现审计](research-atlas-20261119.md)
 - [2026-11-21：MIOH 多图评测与 CVPR 补齐](research-atlas-20261121.md)
 - [2026-11-28：FINER、JMLR 与视觉幻觉增量](research-atlas-20261128.md)
+- [2027-01-02：Devils in Middle Layers、JMLR 新页与视觉证据候选](research-atlas-20270102.md)
 - [2026-12-26：VCD、JMLR 新文章与视觉裁剪候选](research-atlas-20261226.md)
 - [2026-12-19：HallusionBench、PatchGate v2 与 JMLR 新论文页](research-atlas-20261219.md)
 - [2026-12-12：HalLoc、ACCV 正式卷与视觉反事实候选](research-atlas-20261212.md)

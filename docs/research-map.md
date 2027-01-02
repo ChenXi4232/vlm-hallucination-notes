@@ -40,6 +40,7 @@ flowchart TD
 
 ## 推荐阅读顺序
 
+- [Devils in Middle Layers](papers/devils-in-middle-layers.md) 提供 CVPR 主会的中层注意力基线。沿同一个图像前缀核对注意力读数、输出差异和真实对象保留，配合 [Reallocating Attention](papers/reallocating-attention.md) 比较同一问题的不同干预位置。
 - [VCD](papers/vcd.md) 给出全图噪声的双分支解码基线。与 [M3ID](papers/m3id.md) 的图像条件对照和 [VISOR](papers/visor.md) 的属性边际一起读，按同前缀核对负支的语义。
 - [HallusionBench](papers/hallusionbench.md) 固定题目、改变视觉条件，再与 [FINER](papers/finer.md) 固定图像的文本替换一起读。记录逐题组转移、编辑图风险和无图拒答。
 - 对局部幻觉先读 [HalLoc](papers/halloc.md) 的四类 span 和长描述漏检，再用 [VisER](papers/viser.md) 与 [PAS](papers/pas-prelim-attention-score.md) 的对象词协议对齐比较。固定回复后以同图对照确认视觉依赖。
