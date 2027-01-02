@@ -52,6 +52,7 @@ tags:
 
 ### CVPR 主会历史补齐
 
+- [Devils in Middle Layers](../papers/devils-in-middle-layers.md) 已完成 CVPR 2025 主会历史补齐，登记强干预造成的对象 F1 下滑和代码层位端点。
 - [VCD](../papers/vcd.md) 已完成 CVPR 2024 主会历史补齐。正文设置与作者脚本默认参数分别登记。
 - [HallusionBench](../papers/hallusionbench.md) 已完成 CVPR 2024 主会历史补齐，含题组分母、人工与自动评分、公开版本核对。
 - [HalLoc](../papers/halloc.md) 已完成 CVPR 2025 主会历史补齐。扩展自然输出的校准和对照准备见 Note。
@@ -154,3 +155,7 @@ PMLR 306于2026-09-29公开。本轮完成全卷标题筛选，并对19篇直接
 ## 2026-12-26 待读批次
 
 [本轮评分与证据缺口](../reading-notes/research-atlas-20261226.md) 优先登记视觉裁剪引发的误报、区域内证据竞争、选择性修复和选项顺序对照。
+
+## 2027-01-02 待读批次
+
+优先复核 DrstiBench 的裁剪参考偏差、Confidence Trap 的承诺顺序、RHCD 的视频头反事实和 FRAME-P 的坐标通路。预印本分级和待核证据见[本轮来源核验](../reading-notes/research-atlas-20270102.md#arxiv)。

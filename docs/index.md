@@ -20,10 +20,10 @@ hide:
 </div>
 
 <div class="stat-grid">
-  <div class="stat-card"><strong>52</strong><span>Deep Paper Notes</span></div>
+  <div class="stat-card"><strong>53</strong><span>Deep Paper Notes</span></div>
   <div class="stat-card"><strong>5</strong><span>核心研究方向</span></div>
   <div class="stat-card"><strong>4</strong><span>干预层级</span></div>
-  <div class="stat-card"><strong>52 / 52</strong><span>官方图/缺图说明 + 实验登记</span></div>
+  <div class="stat-card"><strong>53 / 53</strong><span>官方图/缺图说明 + 实验登记</span></div>
 </div>
 
 ## 研究入口
@@ -68,6 +68,8 @@ flowchart LR
 
 ## 最近接入
 
+- [Devils in Middle Layers](papers/devils-in-middle-layers.md) · CVPR 2025 主会。中层图像注意力干预、CHAIR 与对象 F1 的强度权衡。
+- [2027-01-02 来源核验](reading-notes/research-atlas-20270102.md) · JMLR 新页和扩散、多实例绑定、视频证据候选。
 - [VCD](papers/vcd.md)：CVPR 2024 主会，原图与噪声图双路解码，核对负类误报及官方代码默认值。
 - [2026-12-26 来源核验](reading-notes/research-atlas-20261226.md)：JMLR 新页、CVPR 官方审稿培训和近期视觉反事实候选。
 - [HallusionBench](papers/hallusionbench.md)：CVPR 2024 主会，对照原图、编辑图与无图，区分逐题和同题组可靠性。

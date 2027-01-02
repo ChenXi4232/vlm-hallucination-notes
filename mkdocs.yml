@@ -64,6 +64,7 @@ nav:
           - M3ID: papers/m3id.md
           - Self-Introspective Decoding: papers/self-introspective-decoding.md
       - Attention Head / Causal Path:
+          - Devils in Middle Layers: papers/devils-in-middle-layers.md
           - Reallocating Attention: papers/reallocating-attention.md
           - AdaIAT: papers/adaiat.md
           - HEAL Synergy Heads: papers/heal-synergy-heads.md
@@ -150,6 +151,7 @@ nav:
       - 2026-11-19 来源核验: reading-notes/research-atlas-20261119.md
       - 2026-11-21 来源核验: reading-notes/research-atlas-20261121.md
       - 2026-11-28 来源核验: reading-notes/research-atlas-20261128.md
+      - 2027-01-02 来源核验: reading-notes/research-atlas-20270102.md
       - 2026-12-26 来源核验: reading-notes/research-atlas-20261226.md
       - 2026-12-19 来源核验: reading-notes/research-atlas-20261219.md
       - 2026-12-12 来源核验: reading-notes/research-atlas-20261212.md

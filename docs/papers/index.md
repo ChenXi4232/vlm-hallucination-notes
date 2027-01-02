@@ -8,10 +8,10 @@ description: 由 Deep Paper Note front matter 自动生成
 此页由 `scripts/build_indexes.py` 根据 Deep Paper Note front matter 自动生成。分类是多维元数据，不要求一篇论文只能属于一个文件夹。
 
 <div class="stat-grid">
-<div class="stat-card"><strong>52</strong><span>Deep Paper Notes</span></div>
+<div class="stat-card"><strong>53</strong><span>Deep Paper Notes</span></div>
 <div class="stat-card"><strong>6</strong><span>研究方向</span></div>
 <div class="stat-card"><strong>10</strong><span>来源类型</span></div>
-<div class="stat-card"><strong>52</strong><span>已精读</span></div>
+<div class="stat-card"><strong>53</strong><span>已精读</span></div>
 </div>
 
 <div class="paper-index-toolbar" data-paper-index-toolbar>
@@ -22,13 +22,14 @@ description: 由 Deep Paper Note front matter 自动生成
     <option value="year-desc">论文年份：新到旧</option>
     <option value="title-asc">标题：A–Z</option>
   </select>
-  <span class="paper-sort-status" aria-live="polite">共 52 篇</span>
+  <span class="paper-sort-status" aria-live="polite">共 53 篇</span>
 </div>
 
 <div id="paper-index-table" markdown="1">
 
 | 论文 | 收录时间 | 年份 / 来源 | 研究方向 | 资源类型 | 状态 |
 |---|---:|---:|---|---|---|
+| [Devils in Middle Layers of Large Vision-Language Models: Interpreting, Detecting and Mitigating Object Hallucinations via Attention Lens](devils-in-middle-layers.md) | 2027-01-02 | 2025 · CVPR | Attention Head / Path | 机制与方法论文 | 已精读 |
 | [Mitigating Object Hallucinations in Large Vision-Language Models through Visual Contrastive Decoding](vcd.md) | 2026-12-26 | 2024 · CVPR | Token / Logit | 方法论文 | 已精读 |
 | [HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language Models](hallusionbench.md) | 2026-12-19 | 2024 · CVPR | Evaluation / Benchmark | Benchmark 论文 | 已精读 |
 | [HalLoc: Token-level Localization of Hallucinations for Vision Language Models](halloc.md) | 2026-12-12 | 2025 · CVPR | Evaluation / Benchmark | Benchmark 论文 | 已精读 |
@@ -88,6 +89,7 @@ description: 由 Deep Paper Note front matter 自动生成
 
 ### Attention Head / Path
 
+- [Devils in Middle Layers of Large Vision-Language Models: Interpreting, Detecting and Mitigating Object Hallucinations via Attention Lens](devils-in-middle-layers.md)
 - [Reallocating Attention Across Layers to Reduce Multimodal Hallucination](reallocating-attention.md)
 - [AdaIAT: Adaptively Increasing Attention to Generated Text to Alleviate Hallucinations in LVLM](adaiat.md)
 - [MLLMs Hallucinate when Information Distribution Drifts in Synergy Heads](heal-synergy-heads.md)
@@ -161,7 +163,7 @@ description: 由 Deep Paper Note front matter 自动生成
 ### 资源类型
 
 - **方法论文**：33
-- **机制与方法论文**：6
+- **机制与方法论文**：7
 - **Benchmark 论文**：5
 - **Benchmark 与方法论文**：2
 - **检测论文**：2
@@ -171,7 +173,7 @@ description: 由 Deep Paper Note front matter 自动生成
 
 ### 论文来源
 
-- **CVPR**：22
+- **CVPR**：23
 - **arXiv**：12
 - **ACL**：5
 - **NeurIPS**：3
